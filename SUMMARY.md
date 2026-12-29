@@ -20,6 +20,7 @@
   * [Auction House](play/content/auction-house.md)
   * [Chat Auctions](play/content/auction-house-1.md)
   * [Chest Shops](play/content/chest-shops.md)
+  * [Item Worth](play/content/item-worth.md)
   * [Player Warps](play/content/player-warps.md)
   * [Jobs](play/content/jobs.md)
   * [Banking](play/content/bank.md)

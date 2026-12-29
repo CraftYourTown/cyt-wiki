@@ -10,20 +10,20 @@ Minimum upkeep starts at £375/day for all towns, additional claimed blocks will
 
 | Name                           | Cost                          | Town Bank or Player's Cash           |
 | ------------------------------ | ----------------------------- | ------------------------------------ |
-| Creating a Town                | £10000                        | Player's Cash                        |
+| Creating a Town                | £10,000                       | Player's Cash                        |
 | Upkeep                         | £12.50/claimed town-block/day | Town Bank                            |
 | Default Tax (for town members) | £50                           | Player's Cash                        |
 | Default Shop/Plot/Embassy Tax  | £50                           | Player's Cash                        |
-| Rename Town                    | £2500                         | Town Bank                            |
-| Merge Town                     | £10000                        | Town Bank (that initiates the merge) |
+| Rename Town                    | £2,500                        | Town Bank                            |
+| Merge Town                     | £10,000                       | Town Bank (that initiates the merge) |
 | Claim Town-block               | £350                          | Town Bank                            |
 | Purchase Bonus Town-blocks     | £500                          | Town Bank                            |
-| Reclaim Ruined Town            | £10000                        | Player's Cash                        |
-| Claim Outpost                  | £50000                        | Town Bank                            |
+| Reclaim Ruined Town            | £10,000                       | Player's Cash                        |
+| Claim Outpost                  | £50,000                       | Town Bank                            |
 
 ## Nation Costs
 
-<table><thead><tr><th width="248">Name</th><th width="192.33333333333331">Cost</th><th>Nation/Town Bank or Player's Cash</th></tr></thead><tbody><tr><td>Creating a Nation</td><td>£150000</td><td>Player's Cash</td></tr><tr><td>Upkeep</td><td>£750/town in nation/day</td><td>Nation Bank</td></tr><tr><td>Default Tax (for members)</td><td>£500</td><td>Town Bank</td></tr><tr><td>Rename Cost</td><td>£7500</td><td>Nation Bank</td></tr><tr><td>Town Upkeep Reduction</td><td>10% reduction</td><td>Town Bank</td></tr></tbody></table>
+<table><thead><tr><th width="248">Name</th><th width="192.33333333333331">Cost</th><th>Nation/Town Bank or Player's Cash</th></tr></thead><tbody><tr><td>Creating a Nation</td><td>£150,000</td><td>Player's Cash</td></tr><tr><td>Upkeep</td><td>£750/town in nation/day</td><td>Nation Bank</td></tr><tr><td>Default Tax (for members)</td><td>£500</td><td>Town Bank</td></tr><tr><td>Rename Cost</td><td>£7,500</td><td>Nation Bank</td></tr><tr><td>Town Upkeep Reduction</td><td>10% reduction</td><td>Town Bank</td></tr></tbody></table>
 
 ## Nation Town Block Bonus
 

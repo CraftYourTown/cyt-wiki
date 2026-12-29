@@ -15,7 +15,7 @@ Magic Scrolls are consumable items that permanently enchant your gear with power
 
 ## How To Obtain
 
-Attribute scrolls are obtainable through [Tower](towers.md) Crates
+Attribute scrolls are obtainable through [Tower](towers.md) Crates.
 
 {% hint style="warning" %}
 Scrolls cannot be applied inside chest or anvil inventories. Use your player inventory.

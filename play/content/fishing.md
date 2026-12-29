@@ -25,7 +25,7 @@ All fish are currently available to be caught in all biomes and require no bait.
 
 Entropy is a currency used for Fishing. Entropy can be used to buy upgrades and augments.
 
-You can obtain Entropy by catching custom fish, gutting fish in the Gutting Station (**/fish gut**), completing Deliveries (**/fish deliveries**), using Entropy Crystals (items that store Entropy) or as a reward from various places such as the [Crates](https://github.com/CraftYourTown/cyt-wiki/blob/main/how-to-play/content/broken-reference/README.md) here on CYT!
+You can obtain Entropy by catching custom fish, gutting fish in the Gutting Station (**/fish gut**), completing Deliveries (**/fish deliveries**), using Entropy Crystals (items that store Entropy) or as a reward from various places such as the Crates here on CYT!
 
 ### What are the Augments?
 
@@ -35,7 +35,7 @@ As explained above, Augments are Custom Enchantments specific to fishing rods.
 In-Game Command: **/fish augment** and **/fish augments**
 {% endhint %}
 
-There are two ways you can obtain augments
+There are two ways you can obtain augments:
 
 Firstly, you can uncover a Mystery Augment, an item obtained as a prize from Daily Rewards, Crates, Envoys, and many more places. A Mystery Augment will turn into any of the 12 augments available!
 
@@ -271,7 +271,7 @@ Perception gives you more entropy from catching custom fish. The higher the leve
 * 4x Glowstone
 * 3x Turtle Egg
 * 3x Nautilus Shell
-* 10x Crab Claw(obtained by killing crabs)
+* 10x Crab Claw (obtained by killing crabs)
 
 </details>
 
@@ -336,7 +336,7 @@ Master Fisherman gives you a higher chance to catch higher-tier fish. This augme
 **Requirements**
 
 * Required Fishing Level: **45**
-* Entropy Cost: **1200,000**
+* Entropy Cost: **1,200,000**
 * Max Augment Level: **20**
 
 **Crafting Requirements**
@@ -357,7 +357,7 @@ Master Fisherman gives you a higher chance to catch higher-tier fish. This augme
 
 **Description**
 
-Snow Globe will randomly create a Snow Ring that gives bonus entropy and xp when fishing inside of it. Works for all players who are inside
+Snow Globe will randomly create a Snow Ring that gives bonus entropy and XP when fishing inside of it. Works for all players who are inside.
 
 **Requirements**
 
@@ -367,10 +367,10 @@ Snow Globe will randomly create a Snow Ring that gives bonus entropy and xp when
 
 **Acquisition**
 
-* Snow Globe is a limited time augment obtained through the yearly Crabmas Event, which usually takes place in December.
-* Players would have to fish in a variety of different vanilla biomes and catch approximately 30 fish to discover whether Crabmas was to be found in that biome
-* Players who fished in that the biome with crabmas could spawn a Crabmas Minion
-* Crabmas Minions could drop crabmas orbs, a total of 5 could be consumed to spawn the Crabmas Boss, which had a low chance of dropping 1 Snowglobe Augment to whoever killed the boss
+* Snow Globe is a limited-time augment obtained through the yearly Crabmas Event, which usually takes place in December.
+* Players would have to fish in a variety of different vanilla biomes and catch approximately 30 fish to discover whether Crabmas was to be found in that biome.
+* Players who fished in the biome with Crabmas could spawn a Crabmas Minion.
+* Crabmas Minions could drop Crabmas Orbs, a total of 5 could be consumed to spawn the Crabmas Boss, which had a low chance of dropping 1 Snowglobe Augment to whoever killed the boss.
 
 </details>
 
@@ -391,9 +391,9 @@ The tournament types are:
 
 ### **Prizes**
 
-At the end of the tournament, players in 1st, 2nd, 3rd place, and participation rewards are rewarded:
+At the end of the tournament, the following rewards are given out:
 
-* **1st Place** - 1 Rare Key, 2 Uncommon Key & £2000
-* **2nd Place** - 2 Uncommon Keys & £1000
+* **1st Place** - 1 Rare Key, 2 Uncommon Keys & £2,000
+* **2nd Place** - 2 Uncommon Keys & £1,000
 * **3rd Place** - 1 Uncommon Key & £500
 * **Participation** - £100

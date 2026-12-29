@@ -8,15 +8,13 @@ In-Game Command: **/mcmmo**
 
 One of the features of CYT is mcMMO, which is a plugin that gives you extra abilities for doing different skills. For a better understanding of the plugin and all its features, continue reading and click on the skill you want expanded information on!
 
-
-
 ### Gathering Skills:
 
 <details>
 
 <summary>Excavation</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 By digging things with a shovel, alternatively one of its skills gives you treasures, those treasures give you excavation experience depending on rarity!
 
@@ -32,7 +30,7 @@ Archaeology: It will drop you treasures depending on your level and what you are
 
 <summary>Fishing</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 From fishing, each fish gives different experience, the rarer the better, and you also get more experience depending on treasure hunter's item rarity!
 
@@ -40,13 +38,13 @@ From fishing, each fish gives different experience, the rarer the better, and yo
 
 Fisherman's Diet: Gives you more hunger bars when eating fished foods
 
-Ice Fishing: Breaks block of ice when ur fishing into it, to allow you to fish effectively in ice/snow biomes
+Ice Fishing: Breaks block of ice when your fishing into it, to allow you to fish effectively in ice/snow biomes
 
 Magic Hunter: Allows you to get enchanted items when fishing
 
-Master Angler: Improves chance of getting a bite (Reducing the time waiting for ur bobber to get a catch)
+Master Angler: Improves chance of getting a bite (Reducing the time waiting for your bobber to get a catch)
 
-Treasure hunter: Gives you treasures, ranked common, uncommon, rare, epic, legendary and mythic, as you level up you have more chances for higher rarities, allowing you to get a lot of different drops!
+Treasure Hunter: Gives you treasures, ranked common, uncommon, rare, epic, legendary and mythic, as you level up you have more chances for higher rarities, allowing you to get a lot of different drops!
 
 Shake: Allows you to use a fishing rod on mobs, giving you their drops and damaging them
 
@@ -56,9 +54,9 @@ Shake: Allows you to use a fishing rod on mobs, giving you their drops and damag
 
 <summary>Herbalism</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
-You gain experience from farming fully grown crops, the experience varies based on plant and it stacks for sugarcane, cactus and glow berries, basically if they are multiple blocks grown
+You gain experience from farming fully grown crops, the experience varies based on plant and it stacks for sugarcane, cactus and glow berries, basically anything that grows multiple blocks tall
 
 #### Skills:
 
@@ -68,7 +66,7 @@ Verdant Bounty: Gives you triple drops when you farm crops (This unlocks at 1000
 
 Farmer's Diet: Gives you more hunger restored from eating farming products
 
-Green Terra: This is an active skill, activate using right click (on air) with a hoe, then starting farming, it triples your drops
+Green Terra: This is an active skill, activate using right click (on air) with a hoe, then start farming, it triples your drops
 
 Green Thumb: This ability allows you to transform dirt/cobble/stone brick into their plant counterpart by right clicking them with seeds
 
@@ -76,15 +74,13 @@ Green Thumb (Passive): Allows you to auto replant from your inventory when you h
 
 Hylian Luck: Gives a small chance to find items when breaking with a sword. (This applies to grass, saplings and stuff in the wild)
 
-
-
 </details>
 
 <details>
 
 <summary>Mining</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 You get experience when you mine, and even more experience when you mine ores!
 
@@ -102,7 +98,7 @@ Mother Lode: Gives you triple drop chance when mining (This unlocks at 1000, and
 
 <summary>Woodcutting</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Chop trees, different trees give different experience
 
@@ -120,15 +116,13 @@ Clean Cuts: Gives you triple drop chance
 
 </details>
 
-
-
 ### Combat Skills:
 
 <details>
 
 <summary>Archery</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Gives you experience based on how much damage you cause with a bow and arrow
 
@@ -148,7 +142,7 @@ Archery Limit Break: Also increases damage done with your bow
 
 <summary>Axes</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Gives you experience based on how much damage you cause with an axe
 
@@ -162,7 +156,7 @@ Critical Strikes: Chance for double damage
 
 Greater Impact: Deal bonus damage to unarmored foes
 
-Skull Splitter: This active skill allows you to do do a aoe hit, to use it right click with ur axe and start swinging on your foes.
+Skull Splitter: This active skill allows you to do an AoE hit, to use it right click with your axe and start swinging on your foes.
 
 Armor Impact: Disabled
 
@@ -172,7 +166,7 @@ Armor Impact: Disabled
 
 <summary>Crossbows</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Gives you experience based on how much damage you cause with a crossbow
 
@@ -180,7 +174,7 @@ Gives you experience based on how much damage you cause with a crossbow
 
 Crossbows Limit Break: Increased damage on tough opponents
 
-Trick Shot: Makes your arrows bounce with steep angle.
+Trick Shot: Makes your arrows bounce at steep angles
 
 Powered Shot: Increases damage done with crossbows
 
@@ -190,7 +184,7 @@ Powered Shot: Increases damage done with crossbows
 
 <summary>Maces</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Gives you experience based on how much damage you cause with a mace
 
@@ -198,7 +192,8 @@ Gives you experience based on how much damage you cause with a mace
 
 Maces Limit Break: Increased damage against tough opponents
 
-Crush: Adds bonus damage to your attacks\
+Crush: Adds bonus damage to your attacks
+
 Cripple: Gives slowness to enemies you cripple
 
 </details>
@@ -207,17 +202,17 @@ Cripple: Gives slowness to enemies you cripple
 
 <summary>Swords</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Gives you experience based on how much damage you cause with a sword
 
 #### Skills:
 
-Counter Attack: Reflect a portion of damage when attacked (You must have ur sword out)
+Counter Attack: Reflect a portion of damage when attacked (You must have your sword out)
 
 Rupture: Apply a damage over time effect on enemies you rupture
 
-Serrated Strikes: Deal part of ur damage in an AOE with a chance to apply rupture, this is an active skill, right click using a sword then start swinging on your foes
+Serrated Strikes: Deal part of your damage in an AoE with a chance to apply rupture, this is an active skill, right click using a sword then start swinging on your foes
 
 Stab: You stab harder, adds bonus damage to your attacks.
 
@@ -229,21 +224,21 @@ Swords Limit Break: Increased damage against tough opponents
 
 <summary>Taming</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 You get experience from taming mobs and when they deal damage to your enemies.
 
 #### Skills:
 
-Beast Lore: Hitting ur pets with a bone allows you to check their hp
+Beast Lore: Hitting your pets with a bone allows you to check their HP
 
-Call of the Wild: Summon an animal to your side,&#x20;
+Call of the Wild: Summon an animal to your side
 
-Environmentally aware: makes your tames immune to fall damage, teleport to you on cactus or lava damage
+Environmentally Aware: Makes your tames immune to fall damage, teleport to you on cactus or lava damage
 
 Fast Food Service: Chance for wolves to heal on attack
 
-Gore: Critical strike that applies rupture (from swords)
+Gore: Critical strike that applies rupture (from Swords)
 
 Holy Hound: Healed by magic and poison instead of being damaged.
 
@@ -261,7 +256,7 @@ Thick Fur: Damage reduction, fire resistance
 
 <summary>Tridents</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 Gain experience based on how much damage you do with a trident
 
@@ -277,7 +272,7 @@ Tridents Limit Break: Increases damage against tough opponents
 
 <summary>Unarmed</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 You get experience based on damage with your fist
 
@@ -285,7 +280,7 @@ You get experience based on damage with your fist
 
 Arrow Deflect: Chance to deflect arrows
 
-Berserk: Increased damage, breaks weak materials, to use right click with ur fist and attack ur foes or break weak materials.
+Berserk: Increased damage, breaks weak materials, to use right click with your fist and attack your foes or break weak materials.
 
 Block Cracker: When using berserk on blocks like Stone Brick, you transform them into the cracked variant
 
@@ -293,13 +288,11 @@ Steel Arm Style: Increased damage with your fist
 
 Iron Grip: Prevents you from being disarmed (Not useful due to disarming being disabled)
 
-Disarming: Disabled&#x20;
+Disarming: Disabled
 
 Unarmed Limit Break: Increased damage against tough opponents
 
 </details>
-
-
 
 ### Misc Skills:
 
@@ -307,9 +300,9 @@ Unarmed Limit Break: Increased damage against tough opponents
 
 <summary>Acrobatics</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
-You get experienced based on fall damage or successful dodges
+You get experience based on fall damage or successful dodges
 
 #### Skills:
 
@@ -323,7 +316,7 @@ Roll: If you hold sneak when you fall, it will reduce fall damage, if you press 
 
 <summary>Alchemy</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 You get experience from brewing potions, the more advanced it is, the more experience you gain.
 
@@ -331,7 +324,7 @@ You get experience from brewing potions, the more advanced it is, the more exper
 
 Catalysis: Increases potion brewing speed
 
-Concoctions: Allows you to create custom potions using difference ingredients.
+Concoctions: Allows you to create custom potions using different ingredients.
 
 </details>
 
@@ -339,9 +332,9 @@ Concoctions: Allows you to create custom potions using difference ingredients.
 
 <summary>Repair</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
-You gain experience by repairing things, by right clicking them on a iron block, the more you repair from those the more experience you gain along with the better the item, the more experience you get.
+You gain experience by repairing things, by right clicking them on an iron block, the more you repair from those the more experience you gain along with the better the item, the more experience you get.
 
 #### Skills:
 
@@ -357,13 +350,13 @@ Super Repair: Double effectiveness of repair
 
 <summary>Salvage</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 This is a child skill, this will add up (Repair+Fishing) then divide by 2.
 
 #### Skills:
 
-Scrap Collector: Salvage resources spent on the item by right clicking on a gold block, this is toggleable in /toggle&#x20;
+Scrap Collector: Salvage resources spent on the item by right clicking on a gold block, this is toggleable in /toggle
 
 Arcane Salvage: When salvaging, gives you a chance of salvaging the enchants.
 
@@ -373,21 +366,19 @@ Arcane Salvage: When salvaging, gives you a chance of salvaging the enchants.
 
 <summary>Smelting</summary>
 
-#### How do i gain experience:
+#### How do I gain experience?
 
 This is a child skill, this will add up (Mining+Repair) then divide by 2.
 
 #### Skills:
 
-Fuel Efficiency: Increases burn time of fuel used in furances when smelting
+Fuel Efficiency: Increases burn time of fuel used in furnaces when smelting
 
 Second Smelt: Gives a chance of doubling the smelted item
 
-Vanilla XP Multiplier: While this isnt a skill, it falls in smelting, it increases xp gained from smelting resources.
+Vanilla XP Multiplier: While this isn't a skill, it falls in smelting, it increases XP gained from smelting resources.
 
 </details>
-
-
 
 {% hint style="info" %}
 For more information on this feature, check out [this site](https://mcmmo.fandom.com/wiki/McMMO_Wiki) on all things mcMMO!

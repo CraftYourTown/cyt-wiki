@@ -15,7 +15,7 @@ Minions can be utilised to perform repetitive actions automatically.
 * Collector Minion - automatically picks up ground items and stores in a linked container
 * Farmer Minion - automatically farms around them
 * Feeder Minion - automatically feeds nearby minions
-* Lumberjack Minion - automatically cuts tree that's in front of them
+* Lumberjack Minion - automatically cuts trees that are in front of them
 * Slayer Minion - automatically kills mobs within range
 
 ### Upgrades

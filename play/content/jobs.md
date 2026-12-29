@@ -24,7 +24,7 @@ The different jobs that you can join and earn money/job XP from are:
 
 ### **How do I do my Job?**
 
-Check your **/jobsinfo** to see what you can do within your job and what pays the best - this could include breaking blocks, crafting items, killing mobs, harvesting crops and more.&#x20;
+Check your **/jobsinfo** to see what you can do within your job and what pays the best - this could include breaking blocks, crafting items, killing mobs, harvesting crops and more.
 
 ### What is the Money and XP Limit?
 

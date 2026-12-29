@@ -22,7 +22,7 @@ Displays the prices used with our economy\
 Display highscores\
 \
 **/towny time**\
-Displays time until 'next day' is ran (when taxes get taken and paid)
+Displays time until the next 'new day' (when taxes get taken and paid)
 
 ## **Town Commands:**
 
@@ -50,7 +50,7 @@ Leaves your current town\
 Shows whether or not the chunk you're stood in is claimed by another town and if so, displays information on that town\
 \
 **/town spawn**\
-Teleports you to your towns spawn\
+Teleports you to your town's spawn\
 \
 **/town claim**\
 Claims the chunk you're stood in for your town (must be next to another chunk claimed by your town)\
@@ -101,7 +101,7 @@ Demotes (name) to resident in your town\
 Sets (name) as the mayor of your town\
 \
 **/town set board (message)**\
-Sets the towns board to (message)\
+Sets the town's board to (message)\
 \
 **/town set homeblock**\
 Sets the town home block to your current chunk, must be in your town\
@@ -119,7 +119,7 @@ Sets taxes for residents (not staff, they are exempt) to (amount) per day\
 Sets the taxes for plots owned by residents\
 \
 **/town set name (name)**\
-Changes your towns name\
+Changes your town's name\
 \
 **/town toggle explosion**\
 Toggles explosions within your town\
@@ -143,7 +143,7 @@ Shows command list\
 \
 **/plot set**\
 Shows plot settings options\
-For a list of types you can set plots too, check [this ](https://github.com/CraftYourTown/cyt-wiki/blob/main/how-to-play/towny/broken-reference/README.md)out.\
+For a list of types you can set plots to, see [Plot Types](plot-types.md).\
 \
 **/plot perm**\
 Shows permissions of plot you're stood in\
@@ -183,7 +183,7 @@ Shows plots owned and taxes you pay\
 Adds (name) to your friend list. Can allow friends to build in your plot.\
 \
 **/resident friend remove (name)**\
-Removes (name) to your friend list.\
+Removes (name) from your friend list.\
 \
 **/res set perm**\
 Shows you the possible settings\
@@ -200,7 +200,7 @@ Toggles town chat\
 Toggles nation chat\
 \
 **/g**\
-Toggles global chat
-
+Toggles global chat\
+\
 **/l**\
 Toggles local chat

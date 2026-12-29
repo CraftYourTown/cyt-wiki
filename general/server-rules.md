@@ -89,7 +89,7 @@ Any behavior intended to harm or disrupt the server will result in severe punish
 
 <summary>G5 Offense Penalties</summary>
 
-A \*\*2-Year Ban & Mute\*\* will be issued. Users with intent to play may appeal on the \[Discord Server]\(https://discord.gg/CYT).
+A **2-Year Ban & Mute** will be issued. Users with intent to play may appeal on the [Discord Server](https://discord.gg/cyt).
 
 </details>
 

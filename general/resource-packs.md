@@ -4,7 +4,7 @@
 
 Below are the instructions for enabling the server resource pack if you accidentally denied it originally, or you decide you want to enable it:
 
-* Firstly, go to your server list, select CraftYourTown
+* Firstly, go to your server list and select CraftYourTown
 * Press "Edit" at the bottom left
 * Click "Server Resource Packs: Disabled" until it says "Server Resource Packs: Enabled"
 

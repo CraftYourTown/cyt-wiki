@@ -5,7 +5,7 @@ This feature is exclusive to our **Towny** server
 {% endhint %}
 
 {% hint style="info" %}
-In-game command: **/warp Wizard**
+In-Game Command: **/warp Wizard**
 {% endhint %}
 
 ## What is the Wizard?
@@ -16,7 +16,7 @@ The Wizard is your go-to to upgrade or repair your enchantment books.
 
 <figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-To use the above GUI, all you simply need to do is place the book you want to upgrade in the purple slot, hover over the red bar and it'll tell you how many ancient coins you need. If you have enough, put them in the yellow slot and you'll be able to upgrade the enchantment.
+To use the above GUI, all you need to do is place the book you want to upgrade in the purple slot, hover over the red bar and it'll tell you how many ancient coins you need. If you have enough, put them in the yellow slot and you'll be able to upgrade the enchantment.
 
 To reduce the risk-level of the upgrade failing, you can add more coins - the red/green bar will tell you how many.
 
@@ -24,7 +24,7 @@ To reduce the risk-level of the upgrade failing, you can add more coins - the re
 
 You can get ancient coins from mining or digging - you don't need to be in the relevant job to get the drops.
 
-You may come across Ancient Coin Fragments, these can be crafted into useable ancient coins via a crafting table.
+You may come across Ancient Coin Fragments, these can be crafted into usable ancient coins via a crafting table.
 
 <figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -240,7 +240,7 @@ From lowest to highest:
 
 ### Lure
 
-**Maximum level: 6**
+**Maximum level: 5**
 
 | Upgrade | Coins per attempt | Risk level |
 | ------- | ----------------- | ---------- |

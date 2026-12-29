@@ -5,7 +5,7 @@ This feature is exclusive to our **Towny** server
 {% endhint %}
 
 {% hint style="info" %}
-In game command: **/rankup**
+In-Game Command: **/rankup**
 {% endhint %}
 
 ### What are ranks?

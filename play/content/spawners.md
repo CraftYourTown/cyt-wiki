@@ -5,7 +5,7 @@ This feature is exclusive to our **Towny** server
 {% endhint %}
 
 {% hint style="info" %}
-In-game command: **N/A**
+In-Game Command: **N/A**
 {% endhint %}
 
 ### How to obtain a spawner

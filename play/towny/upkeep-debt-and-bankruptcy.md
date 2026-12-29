@@ -20,7 +20,7 @@ Most towns have taxes to help the mayor pay for their town's upkeep - you can vi
 Town Taxes are taken daily at **9pm UTC** from the Town Bank.
 {% endhint %}
 
-As the mayor of the town, you can choose how much you want to tax your residents using **/t set taxes \<amount>**, or you can use **/t toggle taxpercent** to set tax to be a percentage of your resident's balance.
+As the mayor of the town, you can choose how much you want to tax your residents using **/t set taxes \<amount>**, or you can use **/t toggle taxpercent** to set tax to be a percentage of each resident's balance.
 
 {% hint style="warning" %}
 Using **percentage tax** may discourage players from joining your town, as players with a high balance may be excessively taxed.
@@ -38,4 +38,4 @@ If it is not reclaimed within the final 48 hours, the town will be deleted.
 
 ## Nation Upkeep and Taxes
 
-Nation Upkeep is much more simple than Town Upkeep. Your nation will pay **£750 per day per town in the nation**. You can set taxes that each town in the nation will pay by doing **/n set taxes \<amount>** - there is no option to do tax percent as a nation.
+Nation Upkeep is much simpler than Town Upkeep. Your nation will pay **£750 per day per town in the nation**. You can set taxes that each town in the nation will pay by doing **/n set taxes \<amount>** - there is no option to do tax percent as a nation.

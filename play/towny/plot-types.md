@@ -6,11 +6,11 @@ This feature is exclusive to our **Towny** server
 
 We've had a few questions on what the plot types mean, so this is here to clean that up!
 
-To set a plot to a type, you can do **/plot set \<type name>**. The **\<type name>**'s are listed below.
+To set a plot to a type, you can do **/plot set \<type name>**. The **\<type name>** options are listed below.
 
 **Arena** - PVP is on all the time in arena plots as well as friendly-fire damage. Town health regen is also disabled in arena plots.
 
-**Bank** - A plot designed for **/t deposit** & **/t withdraw** commands. Not required on CYT as we don't force the use of these for these commands.
+**Bank** - A plot designed for **/t deposit** & **/t withdraw** commands. Not required on CYT as we don't force the use of these plots for these commands.
 
 **Embassy** - Allows outsiders from other towns to claim a plot in your town.
 
@@ -24,7 +24,7 @@ To set a plot to a type, you can do **/plot set \<type name>**. The **\<type nam
 
 **Shop** - Allows the use of Chest Shops to be built on these.
 
-**Wilds** - Designates a semi-protected wilderness plot, where trees, flowers, mushrooms etc can be broken but all other blocks cannot.
+**Wilds** - Designates a semi-protected wilderness plot, where trees, flowers, mushrooms etc. can be broken but all other blocks cannot.
 
 ### Identifying a Plot
 

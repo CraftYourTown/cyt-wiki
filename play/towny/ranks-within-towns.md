@@ -61,7 +61,7 @@ All "VIP" permissions plus:\
 All "Assistant" permissions plus:\
 /town (all features)\
 /towny top\
-All abilities in claimed areas (overriding resident switch, build etc settings)
+All abilities in claimed areas (overriding resident switch, build etc. settings)
 
 ## **Mayor:**
 
