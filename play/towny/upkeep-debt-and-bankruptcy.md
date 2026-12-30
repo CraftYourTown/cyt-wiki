@@ -8,9 +8,9 @@ This feature is exclusive to our **Towny** server
 
 ### Town Upkeep
 
-**Town Upkeep** is what your town pays each day to keep its land. It costs **£12.50 per townblock**, with a minimum of **£375 a day**, and is the same for towns of every rank.
+**Town Upkeep** is what your town pays each day to keep its land. It costs **$12.50 per townblock**, with a minimum of **$375 a day**, and is the same for towns of every rank.
 
-<table><thead><tr><th>Town Rank</th><th>Daily Upkeep</th><th width="200">Member Requirement</th><th data-hidden>Upkeep Modifier</th></tr></thead><tbody><tr><td>Default</td><td>£12.50 per townblock</td><td>N/A</td><td></td></tr><tr><td>Ruins</td><td>As above</td><td>0</td><td></td></tr><tr><td>Settlement</td><td>As above</td><td>1</td><td></td></tr><tr><td>Hamlet</td><td>As above</td><td>5</td><td></td></tr><tr><td>Village</td><td>As above</td><td>15</td><td></td></tr><tr><td>Town</td><td>As above</td><td>30</td><td></td></tr><tr><td>Large Town</td><td>As above</td><td>45</td><td></td></tr><tr><td>City</td><td>As above</td><td>60</td><td></td></tr><tr><td>Large City</td><td>As above</td><td>75</td><td></td></tr><tr><td>Metropolis</td><td>As above</td><td>100</td><td></td></tr></tbody></table>
+<table><thead><tr><th>Town Rank</th><th>Daily Upkeep</th><th width="200">Member Requirement</th><th data-hidden>Upkeep Modifier</th></tr></thead><tbody><tr><td>Default</td><td>$12.50 per townblock</td><td>N/A</td><td></td></tr><tr><td>Ruins</td><td>As above</td><td>0</td><td></td></tr><tr><td>Settlement</td><td>As above</td><td>1</td><td></td></tr><tr><td>Hamlet</td><td>As above</td><td>5</td><td></td></tr><tr><td>Village</td><td>As above</td><td>15</td><td></td></tr><tr><td>Town</td><td>As above</td><td>30</td><td></td></tr><tr><td>Large Town</td><td>As above</td><td>45</td><td></td></tr><tr><td>City</td><td>As above</td><td>60</td><td></td></tr><tr><td>Large City</td><td>As above</td><td>75</td><td></td></tr><tr><td>Metropolis</td><td>As above</td><td>100</td><td></td></tr></tbody></table>
 
 ### Town Taxes
 
@@ -30,14 +30,14 @@ If you're the mayor, set your town's tax with **/t set taxes \<amount>**. You ca
 
 If your Town Bank can't cover the day's upkeep, your town goes **bankrupt** and its balance goes negative. You won't be able to make changes to your town until you deposit enough to bring the balance back above zero.
 
-Your town's **debt cap** is how far negative its balance can go. It's the combined price of all your claimed chunks, outposts and plots, up to a maximum of £100,000.
+Your town's **debt cap** is how far negative its balance can go. It's the combined price of all your claimed chunks, outposts and plots, up to a maximum of $100,000.
 
 If you reach your debt cap, your town falls into **ruins** for 72 hours:
 
 1. **First 24 hours** - the town can be raided, but not reclaimed
-2. **Next 48 hours** - the town can be reclaimed for **£10,000** by typing `/t reclaim`
+2. **Next 48 hours** - the town can be reclaimed for **$10,000** by typing `/t reclaim`
 3. **After 72 hours** - the town is deleted
 
 ## Nation Upkeep and Taxes
 
-Nations pay **£750 a day for each town** in the nation. To help cover this, you can charge every town a fixed daily tax with **/n set taxes \<amount>**.
+Nations pay **$750 a day for each town** in the nation. To help cover this, you can charge every town a fixed daily tax with **/n set taxes \<amount>**.

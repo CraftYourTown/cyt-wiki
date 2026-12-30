@@ -14,7 +14,7 @@ Player Warps (also known as pwarps or PWs) are warps made by players, which anyo
 
 ### **How do I make a Player Warp?**
 
-Stand exactly where you'd like people to arrive, and type **/pw set \<name>**. This costs £10,000.
+Stand exactly where you'd like people to arrive, and type **/pw set \<name>**. This costs $10,000.
 
 The number of Player Warps you can have depends on your rank in **/ranks**:
 
@@ -30,7 +30,7 @@ Useful commands for your Player Warp:
 
 * **/pw desc set/remove \<warp> \<description>** - Set or remove the description (you can use '&' colour codes)
 * **/pw icon set/remove \<warp>** - Set the icon to the item you're holding, or remove it
-* **/pw rename \<warp> \<newname>** - Rename your warp (costs £2,500)
+* **/pw rename \<warp> \<newname>** - Rename your warp (costs $2,500)
 * **/pw ban set/remove \<warp> \<player>** - Ban or unban a player from your warp
 * **/pw rate \<warp> <1-5>** - Rate a warp from 1 to 5 stars
 * **/pw reset \<warp>** - Move your warp to where you're standing (it doesn't delete anything)

@@ -70,11 +70,11 @@ There are three ways to feed them:
 
 | Minion                     | Cost to fill with cash |
 | -------------------------- | ---------------------- |
-| Feeder                     | £200                   |
-| Collector, Farmer          | £225                   |
-| Miner, Seller              | £250                   |
-| Fisher, Lumberjack         | £275                   |
-| Slayer                     | £300                   |
+| Feeder                     | $200                   |
+| Collector, Farmer          | $225                   |
+| Miner, Seller              | $250                   |
+| Fisher, Lumberjack         | $275                   |
+| Slayer                     | $300                   |
 
 {% hint style="success" %}
 The cash price is the same however hungry your minion is, so it's the best value when they're nearly empty.
@@ -119,10 +119,10 @@ A longer range doesn't use any extra hunger, so higher levels get you more block
 | Level | Cost    | Max hunger | Range    | Smelts items |
 | ----- | ------- | ---------- | -------- | ------------ |
 | 1     | -       | 20         | 1 block  | No           |
-| 2     | £5,000  | 28         | 2 blocks | Yes          |
-| 3     | £15,000 | 36         | 3 blocks | Yes          |
-| 4     | £35,000 | 48         | 4 blocks | Yes          |
-| 5     | £70,000 | 64         | 5 blocks | Yes          |
+| 2     | $5,000  | 28         | 2 blocks | Yes          |
+| 3     | $15,000 | 36         | 3 blocks | Yes          |
+| 4     | $35,000 | 48         | 4 blocks | Yes          |
+| 5     | $70,000 | 64         | 5 blocks | Yes          |
 
 {% hint style="warning" %}
 From level 2, cobblestone is smelted into stone. Keep a Miner at level 1 if you'd rather have the cobblestone.
@@ -137,10 +137,10 @@ Each chop breaks a set number of connected blocks, so larger trees may be left p
 | Level | Cost    | Max hunger | Blocks per chop |
 | ----- | ------- | ---------- | --------------- |
 | 1     | -       | 20         | 3               |
-| 2     | £4,000  | 26         | 4               |
-| 3     | £12,000 | 34         | 5               |
-| 4     | £28,000 | 44         | 6               |
-| 5     | £60,000 | 56         | 7               |
+| 2     | $4,000  | 26         | 4               |
+| 3     | $12,000 | 34         | 5               |
+| 4     | $28,000 | 44         | 6               |
+| 5     | $60,000 | 56         | 7               |
 
 ### Farmer
 
@@ -151,10 +151,10 @@ Place it on the same level as your crops, and plant the first ones yourself.
 | Level | Cost    | Max hunger | Area    |
 | ----- | ------- | ---------- | ------- |
 | 1     | -       | 20         | 3 x 3   |
-| 2     | £3,500  | 26         | 5 x 5   |
-| 3     | £10,000 | 34         | 7 x 7   |
-| 4     | £22,000 | 44         | 9 x 9   |
-| 5     | £45,000 | 56         | 11 x 11 |
+| 2     | $3,500  | 26         | 5 x 5   |
+| 3     | $10,000 | 34         | 7 x 7   |
+| 4     | $22,000 | 44         | 9 x 9   |
+| 5     | $45,000 | 56         | 11 x 11 |
 
 {% hint style="warning" %}
 Farmers turn dirt, grass, podzol, paths and **stone** in their area into farmland. Keep them away from any floors you'd like to keep, and plant sugar cane on sand.
@@ -167,10 +167,10 @@ Catches cod, salmon and tropical fish. It needs to face water that's within 4 bl
 | Level | Cost    | Max hunger | Catch chance | Cooks fish |
 | ----- | ------- | ---------- | ------------ | ---------- |
 | 1     | -       | 20         | 20%          | No         |
-| 2     | £5,000  | 24         | 35%          | No         |
-| 3     | £15,000 | 30         | 50%          | Yes        |
-| 4     | £35,000 | 38         | 65%          | Yes        |
-| 5     | £70,000 | 48         | 80%          | Yes        |
+| 2     | $5,000  | 24         | 35%          | No         |
+| 3     | $15,000 | 30         | 50%          | Yes        |
+| 4     | $35,000 | 38         | 65%          | Yes        |
+| 5     | $70,000 | 48         | 80%          | Yes        |
 
 ### Slayer
 
@@ -181,10 +181,10 @@ From level 2, each kill has a 1 in 7 chance of dropping extra loot, as if you'd 
 | Level | Cost     | Max hunger | Range    | Extra loot (1 in 7) | Smelts items |
 | ----- | -------- | ---------- | -------- | ------------------- | ------------ |
 | 1     | -        | 24         | 1 block  | -                   | No           |
-| 2     | £7,500   | 32         | 2 blocks | +1 mob              | No           |
-| 3     | £20,000  | 42         | 3 blocks | +1 mob              | Yes          |
-| 4     | £50,000  | 54         | 4 blocks | +2 mobs             | Yes          |
-| 5     | £100,000 | 70         | 5 blocks | +3 mobs             | Yes          |
+| 2     | $7,500   | 32         | 2 blocks | +1 mob              | No           |
+| 3     | $20,000  | 42         | 3 blocks | +1 mob              | Yes          |
+| 4     | $50,000  | 54         | 4 blocks | +2 mobs             | Yes          |
+| 5     | $100,000 | 70         | 5 blocks | +3 mobs             | Yes          |
 
 {% hint style="danger" %}
 Slayers kill **farm animals** as well as monsters, so keep them away from your cows and sheep! Tamed pets, villagers, wandering traders, camels and ghasts are safe.
@@ -199,10 +199,10 @@ Picks up items from the ground and puts them in its linked chest. It won't do an
 | Level | Cost    | Max hunger | Range     |
 | ----- | ------- | ---------- | --------- |
 | 1     | -       | 20         | 4 blocks  |
-| 2     | £4,000  | 24         | 6 blocks  |
-| 3     | £12,000 | 28         | 8 blocks  |
-| 4     | £25,000 | 34         | 10 blocks |
-| 5     | £50,000 | 40         | 12 blocks |
+| 2     | $4,000  | 24         | 6 blocks  |
+| 3     | $12,000 | 28         | 8 blocks  |
+| 4     | $25,000 | 34         | 10 blocks |
+| 5     | $50,000 | 40         | 12 blocks |
 
 ### Seller
 
@@ -211,10 +211,10 @@ Sells the items in its linked chest to the server shop and pays you straight awa
 | Level | Cost    | Max hunger | Sell price  |
 | ----- | ------- | ---------- | ----------- |
 | 1     | -       | 20         | Normal      |
-| 2     | £6,000  | 24         | 10% extra   |
-| 3     | £18,000 | 28         | 25% extra   |
-| 4     | £40,000 | 34         | 40% extra   |
-| 5     | £80,000 | 40         | 60% extra   |
+| 2     | $6,000  | 24         | 10% extra   |
+| 3     | $18,000 | 28         | 25% extra   |
+| 4     | $40,000 | 34         | 40% extra   |
+| 5     | $80,000 | 40         | 60% extra   |
 
 #### Sell Amount
 
@@ -235,10 +235,10 @@ Fills up any minion within range that's missing 4 or more hunger, for free.
 | Level | Cost    | Max hunger | Range     |
 | ----- | ------- | ---------- | --------- |
 | 1     | -       | 20         | 5 blocks  |
-| 2     | £3,000  | 24         | 10 blocks |
-| 3     | £9,000  | 28         | 15 blocks |
-| 4     | £20,000 | 34         | 20 blocks |
-| 5     | £40,000 | 40         | 25 blocks |
+| 2     | $3,000  | 24         | 10 blocks |
+| 3     | $9,000  | 28         | 15 blocks |
+| 4     | $20,000 | 34         | 20 blocks |
+| 5     | $40,000 | 40         | 25 blocks |
 
 {% hint style="warning" %}
 Feeders get hungry too, and they can't feed themselves or other Feeders. If your Feeder runs out, the rest of your minions soon will as well!

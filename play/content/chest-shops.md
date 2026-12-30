@@ -15,7 +15,7 @@ In-Game Command: **/qs help**
 On Towny, you can also set up a [Player Warp](../towny/features/player-warps.md) to make your shops easy to visit.
 
 {% hint style="warning" %}
-There is a **15%** tax on all shop transactions, a **£10** fee to create a shop, and a **£50** fee to change the price of an existing shop.
+There is a **15%** tax on all shop transactions, a **$10** fee to create a shop, and a **$50** fee to change the price of an existing shop.
 {% endhint %}
 
 {% hint style="success" %}

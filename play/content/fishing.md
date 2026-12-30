@@ -407,7 +407,7 @@ To win each type, you need to:
 
 At the end of the tournament, the following rewards are given out:
 
-* **1st Place** - 1 Rare Key, 2 Uncommon Keys & £2,000
-* **2nd Place** - 2 Uncommon Keys & £1,000
-* **3rd Place** - 1 Uncommon Key & £500
-* **Participation** - £100
+* **1st Place** - 1 Rare Key, 2 Uncommon Keys & $2,000
+* **2nd Place** - 2 Uncommon Keys & $1,000
+* **3rd Place** - 1 Uncommon Key & $500
+* **Participation** - $100

@@ -17,14 +17,14 @@ Not sure what to charge? Type **/iworth hand** while holding an item, or see [It
 The Auction House is the best place to sell items that you don't want to make a whole shop for. Type **/ah** to see everything that's for sale.
 
 {% hint style="warning" %}
-It costs **£100** to list an item, and there's a **15% tax** when it sells (the same as Chest Shops).
+It costs **$100** to list an item, and there's a **15% tax** when it sells (the same as Chest Shops).
 {% endhint %}
 
 ### **How do I sell something?**
 
 1. Hold the item you want to sell
 2. Type **/ah sell \<price> \[currency]**, using **cash** or **coins** (CYT Coins) as the currency
-3. Type the command again to confirm the £100 fee
+3. Type the command again to confirm the $100 fee
 
 Your item will be listed for 48 hours. If it doesn't sell, it'll move to **"Expired Auctions"**.
 
