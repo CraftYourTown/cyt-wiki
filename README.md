@@ -46,7 +46,7 @@ Anyone can suggest or make changes to this Wiki by creating a pull request/issue
 
 ## Where would you like to start?
 
-New to Towny? Take a look at our [Getting Started](play/towny/getting-started.md) guide!
+New here? Take a look at our Getting Started guides for [Towny](play/towny/getting-started.md) and [Skyblock](play/skyblock/getting-started.md)!
 
 {% content-ref url="play/towny/README.md" %}
 [README.md](play/towny/README.md)

@@ -71,6 +71,18 @@
 
 ## Skyblock
 
+**Q: I'm new, where do I start?**\
+**A:** Type `/is create` to get an island, then see our [Getting Started](skyblock/getting-started.md) guide!
+
+**Q: How do I play with my friends?**\
+**A:** Type `/is invite <player>` to add them to your island. See [Islands](skyblock/islands.md#how-do-i-play-with-friends) for the other options.
+
+**Q: How do I let people visit my island?**\
+**A:** Place a sign with `[Welcome]` on the first line. They can then type `/is visit <your name>`.
+
+**Q: Where can I sell my items?**\
+**A:** Use `/sell hand`, or type `/shop` to see what the [Server Shop](skyblock/server-shop.md) buys.
+
 **Q: How do I get** [**Minions**](skyblock/minions.md)**?**\
 **A:** You can get them from Daily Rewards, as well as Uncommon, Rare, and Mango Crates.
 

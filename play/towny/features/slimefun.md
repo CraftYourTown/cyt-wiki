@@ -18,12 +18,29 @@ We run our own version, so some things are different from other servers.
 
 1. Type `/sf guide` to get the Slimefun Guide, then right-click with it in your hand
 2. Pick a category and click an item to see its recipe
-3. Start with **Basic Machines**. You'll need these to craft almost everything else, and the guide shows how to build each one
+3. Start with **Basic Machines**. You'll need these to craft almost everything else, but most of them are [multiblocks](#what-is-a-multiblock), so you **build them in the world** instead of crafting them
 4. Work up to **Energy and Electricity** when you're ready for machines that run by themselves
 
 Everything is **unlocked from the start**, so you don't need to spend XP on research.
 
 Looking for something? Type `/sf search <item>`.
+
+### What is a multiblock?
+
+A multiblock is a machine that you make by **placing normal blocks in the world**. You can't craft it, and you won't get an item for it.
+
+If the guide says **Multiblock** next to a recipe, the picture shows you which blocks to place and where, not what to put in a crafting table.
+
+For example, to make an **Enhanced Crafting Table**:
+
+1. Place a **Dispenser** on the ground
+2. Place a normal **Crafting Table** on top of it
+3. Put the ingredients for the item you want inside the dispenser, laid out as the guide shows
+4. Right-click the crafting table to craft it
+
+{% hint style="warning" %}
+Trying to craft a machine and nothing's happening? Check whether the guide says **Multiblock**. If it does, you need to build it!
+{% endhint %}
 
 ### What can I make?
 

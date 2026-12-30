@@ -39,7 +39,7 @@ Check that your username is spelt correctly before you pay!
 
 * **Sell items for coins** - list something on the [Auction House](auction-house.md) with `/ah sell <price> coins`
 * **Reach Rank X on Towny** - you'll get a bonus of 2,500 CYT Coins. See [Rankups](../towny/features/ranks.md)
-* **Compete on Skyblock** - the top 10 islands by total worth win coins at the end of every month:
+* **Compete on Skyblock** - the top 10 islands by [total worth](../skyblock/island-worth.md) win coins at the end of every month:
 
 | Place      | Reward          |
 | ---------- | --------------- |

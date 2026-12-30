@@ -19,3 +19,22 @@ Be careful! Dangerous mobs roam the mines, and you'll **drop all of the gems** i
 ### Mine Floors
 
 There are 3 floors, and each one is more difficult than the last but has better ores. To unlock the next floor, pay the NPC at the stairs.
+
+Mined blocks come back after a short time, so there's always more to collect.
+
+### Mob Drops
+
+The Stone Drifters, Crystal Crawlers and Ore Sentinels that roam the mines can drop special items. Trade them for useful tools at the [Tool Shop](tool-shop.md).
+
+| Item               | Floor 1 | Floor 2 | Floor 3 |
+| ------------------ | ------- | ------- | ------- |
+| **Ember Shard**    | Yes     | Yes     | Yes     |
+| **Ruby**           | Yes     | Yes     | Yes     |
+| **Frost Gem**      | No      | Yes     | Yes     |
+| **Void Fragment**  | No      | Yes     | Yes     |
+| **Solar Coin**     | No      | Yes     | Yes     |
+| **Shadow Crystal** | No      | No      | Yes     |
+
+{% hint style="success" %}
+Use a sword with **Looting** to help you get more drops!
+{% endhint %}
