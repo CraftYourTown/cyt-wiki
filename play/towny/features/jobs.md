@@ -30,13 +30,17 @@ Type **/jobs join \<job name>**.
 
 Type **/jobsinfo** to see what your job pays you for and what pays the best. This could be breaking blocks, crafting items, killing mobs, harvesting crops and more.
 
+### How do I get paid?
+
+Your money is added straight to your balance as you work, so there's nothing to claim.
+
 ### What is the Money and XP Limit?
 
-There's a limit to how much money and XP you can earn from jobs. Type **/jobs stats** to see yours, and increase it through [Rankups](ranks.md).
+There's a limit to how much money and XP you can earn from jobs. It starts at $10,000 and 10,000 XP. Type **/jobs stats** to see yours, and increase it through [Rankups](ranks.md).
 
 ### How many Jobs can I have?
 
-You can have one job at Rank I. Check **/ranks** to see when you can join more.
+You can have one job at Rank I, and up to six at Rank X. See [Rankups](ranks.md#what-do-i-unlock) for when you unlock each one.
 
 ### How do I leave a Job?
 

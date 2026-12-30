@@ -31,7 +31,7 @@ If you like the look of the town, type `/town join <town name>`, then `/plot cla
 
 ### Option 2: Look through open towns manually
 
-**Command:** `/opentowns`
+**Commands:** `/opentowns` or `/findatown`
 
 Prefer to choose for yourself? Type `/opentowns` to see every open town, then `/town spawn <town>` to visit one.
 

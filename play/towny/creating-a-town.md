@@ -33,7 +33,7 @@ To claim more, stand in a chunk next to your town and type `/t claim`. Each one 
 
 #### **Step 4: Outposts**
 
-To claim land that isn't connected to your town, you'll need to make an outpost, which costs $50,000. Stand where you'd like to arrive when teleporting to it, and type `/t claim outpost`. You can then claim the chunks around it with `/t claim` as usual.
+To claim land that isn't connected to your town, you'll need to make an outpost, which costs $50,000. Stand where you'd like to arrive when teleporting to it, and type `/t claim outpost`. There's no limit to how many you can have. You can then claim the chunks around it with `/t claim` as usual.
 
 #### **Step 5: Taxes**
 

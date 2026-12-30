@@ -14,6 +14,20 @@ Magic Scrolls are single-use items that permanently add stat bonuses to your gea
 
 The bonus is applied instantly and permanently.
 
+### When do bonuses work?
+
+* **Armour** - only while you're wearing it
+* **Tools, weapons and other held items** - only while they're in your main hand
+* **Shields** - only while they're in your off hand
+
+### Do bonuses add up?
+
+Yes! Limits are for each item, so the same scroll adds up across everything you're wearing. For example, Max Health has a limit of 5 hearts per item, so a full set of armour can give you up to **20 extra hearts**.
+
+{% hint style="info" %}
+Already had scrolls on your gear? It updates automatically when you wear or hold it, and keeps all of its bonuses.
+{% endhint %}
+
 ## How To Obtain
 
 You can get scrolls from [Tower](towers.md) Crates.

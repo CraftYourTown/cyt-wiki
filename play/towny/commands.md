@@ -54,11 +54,18 @@ All /town commands can be shortened with /t.
 * **/town toggle public** - Toggles whether or not outsiders can /t spawn to your town
 * **/town toggle pvp** - Toggles whether or not PvP is enabled within your town
 
+## **Nation Commands**
+
+See [Nations](nations.md#nation-commands).
+
 ## **Plot Commands**
 
 * **/plot ?** - Shows command list
 * **/plot set** - Shows plot settings options (see [Plot Types](plot-types.md) for the types you can use)
 * **/plot perm** - Shows the permissions of the plot you're stood in
+* **/plot set perm (group) (permission) (on/off)** - Changes who can do what on your plot (see [Protecting Your Land](protecting-your-land.md))
+* **/plot trust add (name)** - Lets (name) build, break and use everything on your plot
+* **/plot trust remove (name)** - Stops trusting (name) on your plot
 * **/plot toggle** - Similar to /town toggle
 * **/plot claim** - Claims the plot you're stood in
 * **/plot unclaim** - Unclaims the plot you're stood in

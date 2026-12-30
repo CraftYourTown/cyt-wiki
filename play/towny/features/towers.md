@@ -16,6 +16,23 @@ Each tower has **5** levels, and you need to kill a level's boss to reach the ne
 
 During each level, up to **5** waves of minions spawn to defend the boss. Once the boss is dead, the waves stop and any remaining minions despawn.
 
+After the last level, you can leave or carry on in **Infinite Mode** to see how far you can get.
+
+### Rewards
+
+* **Drops** - from minions and the boss as you fight
+* **Tower Crates** - each tower has its own [crate](../../content/crates.md). Trade that tower's coins for keys at `/warp Towers`. This is also how you get [Magic Scrolls](magic-scrolls.md)
+* **First completion** - you'll get a bonus the first time you finish a tower. If your inventory is full, type `/items claim`
+
+The leaderboards at `/warp Towers` show the fastest times and the highest levels reached.
+
+### Commands
+
+* **/tower join \<tower>** - Join a tower
+* **/tower vote \<modifier>** - Vote for a modifier
+* **/tower continue** - Carry on into Infinite Mode after the last level
+* **/tower leave** - Leave the tower
+
 ### Good to know
 
 * The boss has more health when there are more players, and loses some when a player dies

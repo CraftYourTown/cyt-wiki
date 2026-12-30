@@ -10,6 +10,14 @@ Looking for something that's only on one server? Take a look at [Towny Features]
 [cyt-coins.md](cyt-coins.md)
 {% endcontent-ref %}
 
+{% content-ref url="voting.md" %}
+[voting.md](voting.md)
+{% endcontent-ref %}
+
+{% content-ref url="crates.md" %}
+[crates.md](crates.md)
+{% endcontent-ref %}
+
 {% content-ref url="auction-house.md" %}
 [auction-house.md](auction-house.md)
 {% endcontent-ref %}

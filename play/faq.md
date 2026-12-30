@@ -26,7 +26,7 @@
 **A:** Hold the item and type `/iworth hand`, or type `/iworth shops` to compare your own shops with the market. See [Item Worth](content/item-worth.md) for more info!
 
 **Q: How can I get Crate Keys?**\
-**A:** It depends on the crate. You can win keys from server activities, such as Envoys, Tournaments and voting. If you’re looking for a Mango or Clover key, take a look at our Store!
+**A:** It depends on the crate. You can win keys from server activities, such as Envoys, Tournaments and voting. If you’re looking for a Mango or Clover key, take a look at our Store! See [Crates](content/crates.md) for more info.
 
 **Q: How do I find the Store?**\
 **A:** Type `/store` in-game, or go to [https://store.craftyourtown.com/](https://store.craftyourtown.com/) to buy coins. See [CYT Coins & Store](content/cyt-coins.md) for more info!
@@ -41,9 +41,15 @@
 **A:** Click “Open a ticket” in the #create-a-ticket channel on our Discord. For general support, you can also ask any Staff who are online in-game!
 
 **Q: How do I vote and join Vote Parties?**\
-**A:** Type `/v` in-game, then enter your username on each link, exactly as it's shown on the tablist. We hold a Vote Party every 75 votes, so stay online to join in!
+**A:** Type `/v` in-game, then enter your username on each link, exactly as it's shown on the tablist. We hold a Vote Party every 75 votes, so vote every day and stay online to join in! See [Voting & Daily Rewards](content/voting.md).
 
 ## Towny
+
+**Q: I'm new, where do I start?**\
+**A:** See our [Getting Started](towny/getting-started.md) guide!
+
+**Q: How do I stop people touching my things?**\
+**A:** Stand in your plot and type `/plot perm` to see who can do what, then see [Protecting Your Land](towny/protecting-your-land.md) to change it.
 
 **Q: How do I join a town?**\
 **A:** Type `/findatown` in-game, or see [Find a Town](towny/find-a-town.md).
@@ -58,7 +64,7 @@
 **A:** Type `/t spawn` to return to your town's spawn!
 
 **Q: What is the** [**Bank**](towny/features/bank.md)**?**\
-**A:** The Bank stores your money and earns you interest on it. You can upgrade it to store more and earn a higher rate. You can also claim the money you've earned from your Job at `/warp Bank`!
+**A:** The Bank stores your money and earns you interest on it. You can upgrade it to store more and earn a higher rate.
 
 **Q: How do I see my rank permissions, and where do I rank up?**\
 **A:** Type `/ranks` to see what each rank unlocks, and whether you're ready to rank up!

@@ -4,7 +4,11 @@
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-### Here you can find out all our information on creating, maintaining and paying for your town!
+Everything you need to join, build and run a town. If you're new, start with **Getting Started**!
+
+{% content-ref url="getting-started.md" %}
+[getting-started.md](getting-started.md)
+{% endcontent-ref %}
 
 {% content-ref url="find-a-town.md" %}
 [find-a-town.md](find-a-town.md)
@@ -12,6 +16,14 @@ This feature is exclusive to our **Towny** server
 
 {% content-ref url="creating-a-town.md" %}
 [creating-a-town.md](creating-a-town.md)
+{% endcontent-ref %}
+
+{% content-ref url="protecting-your-land.md" %}
+[protecting-your-land.md](protecting-your-land.md)
+{% endcontent-ref %}
+
+{% content-ref url="nations.md" %}
+[nations.md](nations.md)
 {% endcontent-ref %}
 
 {% content-ref url="costs.md" %}

@@ -6,6 +6,14 @@ These features are exclusive to our **Towny** server
 
 Towny also has everything in [Shared Features](../../content/README.md), such as the Auction House, Chest Shops and Fishing.
 
+{% content-ref url="slimefun.md" %}
+[slimefun.md](slimefun.md)
+{% endcontent-ref %}
+
+{% content-ref url="events.md" %}
+[events.md](events.md)
+{% endcontent-ref %}
+
 {% content-ref url="player-warps.md" %}
 [player-warps.md](player-warps.md)
 {% endcontent-ref %}

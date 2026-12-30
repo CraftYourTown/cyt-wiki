@@ -38,12 +38,15 @@ Anyone can suggest or make changes to this Wiki by creating a pull request/issue
 {% endhint %}
 
 {% hint style="info" %}
-✨ **IP Address:** mc.cyt.gg\
+✨ **Java IP:** mc.cyt.gg\
+✨ **Bedrock IP:** br.cyt.gg (port 19132)\
 🌠 **Store:** [https://store.craftyourtown.com/](https://store.craftyourtown.com/)\
 🌎 **Live Map:** [https://map.craftyourtown.com/](https://map.craftyourtown.com/)
 {% endhint %}
 
 ## Where would you like to start?
+
+New to Towny? Take a look at our [Getting Started](play/towny/getting-started.md) guide!
 
 {% content-ref url="play/towny/README.md" %}
 [README.md](play/towny/README.md)
