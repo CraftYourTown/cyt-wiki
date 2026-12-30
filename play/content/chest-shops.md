@@ -1,3 +1,8 @@
+---
+description: >-
+  How to make a Chest Shop on CraftYourTown to buy and sell items with other players, including setup, fees and tax.
+---
+
 # Chest Shops
 
 {% hint style="info" %}

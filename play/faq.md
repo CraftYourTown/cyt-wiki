@@ -1,4 +1,9 @@
-# ❓ FAQ
+---
+description: >-
+  Quick answers to common questions about playing on the CraftYourTown Minecraft server, for both Towny and Skyblock.
+---
+
+# ❓ Frequently Asked Questions
 
 ## General
 

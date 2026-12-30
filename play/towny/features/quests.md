@@ -1,3 +1,8 @@
+---
+description: >-
+  How to complete Quests for fast cash on CraftYourTown Towny, including commands and how many you can have active.
+---
+
 # Quests
 
 {% hint style="info" %}
@@ -8,7 +13,7 @@ This feature is exclusive to our **Towny** server
 In-Game Command: **/quests**
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image_2024-04-13_130534637.png" alt=""><figcaption><p>The main Quests Category menu</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image_2024-04-13_130534637.png" alt="The Quests menu, showing the quest categories"><figcaption><p>The main Quests Category menu</p></figcaption></figure>
 
 ### What are Quests?
 

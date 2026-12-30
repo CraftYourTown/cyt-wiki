@@ -1,3 +1,8 @@
+---
+description: >-
+  The rules for the CraftYourTown Minecraft server, covering behaviour, builds, alternative accounts and how to appeal a punishment.
+---
+
 # 📖 Our Rules
 
 {% hint style="warning" %}

@@ -1,4 +1,9 @@
-# Minions
+---
+description: >-
+  A full guide to Skyblock Minions on CraftYourTown. See every type, upgrade cost and food, and fix a minion that's stopped.
+---
+
+# Skyblock Minions
 
 {% hint style="info" %}
 This feature is exclusive to our **Skyblock** server
@@ -17,11 +22,11 @@ Minions can be obtained through Daily Rewards, as well as Uncommon, Rare, and Ma
 | Minion                    | What it does                                      | Needs a linked chest? |
 | ------------------------- | ------------------------------------------------- | --------------------- |
 | [Miner](#miner)           | Mines the blocks in front of it                   | Optional              |
-| [Lumberjack](#lumberjack) | Chops the tree in front of it                     | Optional              |
+| [Lumberjack](#lumberjack) | Chops down trees around it and replants them      | Optional              |
 | [Farmer](#farmer)         | Harvests and replants the crops around it         | Optional              |
 | [Fisher](#fisher)         | Catches fish from water in front of it            | Optional              |
 | [Slayer](#slayer)         | Kills mobs around it                              | Optional              |
-| [Collector](#collector)   | Picks up items from the ground                    | **Yes**               |
+| [Collector](#collector)   | Picks up items and sorts them into chests         | **Yes**               |
 | [Seller](#seller)         | Sells the items in a chest to the server shop     | **Yes**               |
 | [Feeder](#feeder)         | Keeps your other minions fed                      | No                    |
 
@@ -47,7 +52,7 @@ From the menu, you can also pause, rename, turn and upgrade your minion.
 
 **Punch** your minion to pick it up. It must be at **full hunger** first.
 
-It'll keep its level, but you'll need to set its name, linked chest and sell amount again.
+It'll keep its level, but you'll need to set its name, linked chest, sorting chests and sell amount again. Any XP stored in a Slayer is given to you.
 
 {% hint style="warning" %}
 Island owners can pick up any minion on their island, including ones placed by other members.
@@ -60,7 +65,7 @@ Island owners can pick up any minion on their island, including ones placed by o
 
 ## Feeding your minions
 
-Working makes minions hungry. Each minion uses **1 hunger for every 10 actions**, and stops working when it reaches 0. A minion that never has to wait for work uses about 8 hunger a minute, so a level 1 Miner lasts around 2 and a half minutes.
+Working makes minions hungry. Each minion uses **1 hunger for every 10 actions**, and stops working when it reaches 0. A minion that never has to wait for work uses about 8 hunger a minute, so a level 1 Miner mining one block at a time lasts around 2 and a half minutes.
 
 There are three ways to feed them:
 
@@ -114,15 +119,17 @@ Costs are for upgrading from the previous level.
 
 Mines the blocks directly in front of it in a straight line, as if using a diamond pickaxe. It's perfect for a cobblestone generator!
 
-A longer range doesn't use any extra hunger, so higher levels get you more blocks for the same food. It won't mine chests or spawners.
+**Every block it mines counts as an action**, so a higher level Miner gets you more blocks but also eats more. Its maximum hunger grows to match, so it lasts just as long between feeds. A [Feeder](#feeder) nearby makes a big difference!
+
+It won't mine chests or spawners.
 
 | Level | Cost    | Max hunger | Range    | Smelts items |
 | ----- | ------- | ---------- | -------- | ------------ |
 | 1     | -       | 20         | 1 block  | No           |
-| 2     | $5,000  | 28         | 2 blocks | Yes          |
-| 3     | $15,000 | 36         | 3 blocks | Yes          |
-| 4     | $35,000 | 48         | 4 blocks | Yes          |
-| 5     | $70,000 | 64         | 5 blocks | Yes          |
+| 2     | $5,000  | 40         | 2 blocks | Yes          |
+| 3     | $15,000 | 60         | 3 blocks | Yes          |
+| 4     | $35,000 | 80         | 4 blocks | Yes          |
+| 5     | $70,000 | 100        | 5 blocks | Yes          |
 
 {% hint style="warning" %}
 From level 2, cobblestone is smelted into stone. Keep a Miner at level 1 if you'd rather have the cobblestone.
@@ -130,17 +137,27 @@ From level 2, cobblestone is smelted into stone. Keep a Miner at level 1 if you'
 
 ### Lumberjack
 
-Chops the tree directly in front of it, starting with the block it's facing. Place it right next to the trunk.
+Chops down whole trees around it, leaves included, then replants the saplings. If a tree doesn't drop a sapling, it's replanted for free, so your tree farm never runs out.
 
-Each chop breaks a set number of connected blocks, so larger trees may be left partly standing. It doesn't replant saplings.
+It fells one tree at a time, and each tree counts as **one action**, no matter how big it is. Place it at the same height as the bottom of your trees, and plant the first saplings yourself.
 
-| Level | Cost    | Max hunger | Blocks per chop |
-| ----- | ------- | ---------- | --------------- |
-| 1     | -       | 20         | 3               |
-| 2     | $4,000  | 26         | 4               |
-| 3     | $12,000 | 34         | 5               |
-| 4     | $28,000 | 44         | 6               |
-| 5     | $60,000 | 56         | 7               |
+| Level | Cost    | Max hunger | Area    |
+| ----- | ------- | ---------- | ------- |
+| 1     | -       | 20         | 7 x 7   |
+| 2     | $4,000  | 26         | 9 x 9   |
+| 3     | $12,000 | 34         | 11 x 11 |
+| 4     | $28,000 | 44         | 13 x 13 |
+| 5     | $60,000 | 56         | 15 x 15 |
+
+{% hint style="success" %}
+Leave a gap between your trees. If too many trunks touch each other, the Lumberjack thinks they're a build and leaves them alone.
+{% endhint %}
+
+It works with every tree that grows from a sapling. Mangroves, giant mushrooms and huge fungi don't, so it only chops those if they're directly in front of it. It takes 3 to 7 blocks at a time, depending on its level, and doesn't replant them.
+
+{% hint style="warning" %}
+Lumberjacks only look for natural trees, so log builds are left alone as long as they don't touch a tree. They will chop logs and leaves **directly in front of them** though, so don't face one towards your house!
+{% endhint %}
 
 ### Farmer
 
@@ -162,7 +179,9 @@ Farmers turn dirt, grass, podzol, paths and **stone** in their area into farmlan
 
 ### Fisher
 
-Catches cod, salmon and tropical fish. It needs to face water that's within 4 blocks. It only uses hunger when it catches something.
+Catches cod, salmon, tropical fish and pufferfish. Higher levels can also find rare treasure: **nautilus shells** from level 2, **name tags** from level 3 and **saddles** from level 4.
+
+It needs to face water that's within 4 blocks. It only uses hunger when it catches something.
 
 | Level | Cost    | Max hunger | Catch chance | Cooks fish |
 | ----- | ------- | ---------- | ------------ | ---------- |
@@ -176,33 +195,57 @@ Catches cod, salmon and tropical fish. It needs to face water that's within 4 bl
 
 Kills every mob within range, all at once. If it has a linked chest, it'll collect the drops too.
 
-From level 2, each kill has a 1 in 7 chance of dropping extra loot, as if you'd killed more of that mob.
+From level 2, it kills with **Looting**, so mobs can drop extra items.
 
-| Level | Cost     | Max hunger | Range    | Extra loot (1 in 7) | Smelts items |
-| ----- | -------- | ---------- | -------- | ------------------- | ------------ |
-| 1     | -        | 24         | 1 block  | -                   | No           |
-| 2     | $7,500   | 32         | 2 blocks | +1 mob              | No           |
-| 3     | $20,000  | 42         | 3 blocks | +1 mob              | Yes          |
-| 4     | $50,000  | 54         | 4 blocks | +2 mobs             | Yes          |
-| 5     | $100,000 | 70         | 5 blocks | +3 mobs             | Yes          |
+| Level | Cost     | Max hunger | Range    | Looting | Smelts items | XP storage |
+| ----- | -------- | ---------- | -------- | ------- | ------------ | ---------- |
+| 1     | -        | 24         | 1 block  | -       | No           | 1,000      |
+| 2     | $7,500   | 32         | 2 blocks | I       | No           | 2,500      |
+| 3     | $20,000  | 42         | 3 blocks | I       | Yes          | 5,000      |
+| 4     | $50,000  | 54         | 4 blocks | II      | Yes          | 10,000     |
+| 5     | $100,000 | 70         | 5 blocks | III     | Yes          | 20,000     |
 
 {% hint style="danger" %}
 Slayers kill **farm animals** as well as monsters, so keep them away from your cows and sheep! Tamed pets, villagers, wandering traders, camels and ghasts are safe.
 {% endhint %}
 
-Slayers and Collectors also clear away XP orbs when no players are within their range. Stand close by if you want the XP.
+#### Stored XP
+
+When no players are within its range, your Slayer stores any XP orbs around it. Click **Stored XP** in its menu to collect it all.
+
+Once its storage is full, any extra XP is lost, so remember to empty it!
+
+{% hint style="info" %}
+Collectors clear away XP orbs when no players are within their range. Keep them away from your Slayer if you want to store the XP.
+{% endhint %}
 
 ### Collector
 
-Picks up items from the ground and puts them in its linked chest. It won't do anything without one.
+Picks up items from the ground and puts them in its linked chest. It can also sort items into different chests.
 
-| Level | Cost    | Max hunger | Range     |
-| ----- | ------- | ---------- | --------- |
-| 1     | -       | 20         | 4 blocks  |
-| 2     | $4,000  | 24         | 6 blocks  |
-| 3     | $12,000 | 28         | 8 blocks  |
-| 4     | $25,000 | 34         | 10 blocks |
-| 5     | $50,000 | 40         | 12 blocks |
+| Level | Cost    | Max hunger | Range     | Sorting chests |
+| ----- | ------- | ---------- | --------- | -------------- |
+| 1     | -       | 20         | 4 blocks  | 1              |
+| 2     | $4,000  | 24         | 6 blocks  | 2              |
+| 3     | $12,000 | 28         | 8 blocks  | 3              |
+| 4     | $25,000 | 34         | 10 blocks | 5              |
+| 5     | $50,000 | 40         | 12 blocks | 8              |
+
+#### Sorting chests
+
+1. Put one of each item you'd like to sort in a chest.
+2. Click **Sorting Chests** in your Collector's menu.
+3. **Right-click** the chest to add it.
+
+Your Collector now puts those items in that chest, and everything else in its linked chest. It remembers the items, so you can empty the chest whenever you like.
+
+* To change what goes in a chest, change the items inside and add it again.
+* If a sorting chest is full, its items go in the linked chest instead.
+* To remove all of your sorting chests, **right-click** the **Sorting Chests** button.
+
+{% hint style="success" %}
+Link a [Seller](#seller) to one of your sorting chests to sell some items and keep the rest!
+{% endhint %}
 
 ### Seller
 
@@ -220,7 +263,7 @@ Sells the items in its linked chest to the server shop and pays you straight awa
 
 Your Seller waits until the chest has enough sellable items, then sells them all in one go. By default, it waits for **64 items**.
 
-To change this, click **Sell Amount** in its menu and type a number in chat, or type `cancel` to keep it as it is.
+To change this, click **Sell Amount** in its menu and type a number in chat, or type `cancel` to keep it as it is. For items that stack to 64, a full chest is **1,728** items and a full double chest is **3,456**.
 
 {% hint style="success" %}
 Each sale counts as one action, no matter how many items are sold. A higher sell amount makes your Seller's hunger last much longer!
@@ -260,7 +303,8 @@ If it's red, feed it or click **Resume Minion** in its menu. If it's green or th
 
 * You're **online** - minions stop when their owner logs off
 * Someone is close enough for the area to be **loaded**
-* Miners, Lumberjacks and Fishers are **facing the right way** - you can turn them in the menu
+* Lumberjacks are at the **same height** as your trees, and the trees have **grown**
+* Miners and Fishers are **facing the right way** - you can turn them in the menu
 * Collectors and Sellers have a **linked chest**, and the Collector's chest isn't full
 * Your Seller's chest has reached its **sell amount**, and the shop buys those items
 * You have permission to **build** on the island

@@ -1,4 +1,9 @@
-# Islands
+---
+description: >-
+  How to create a Skyblock island, invite friends, set roles and let visitors in, plus a list of island commands.
+---
+
+# Skyblock Islands
 
 {% hint style="info" %}
 This feature is exclusive to our **Skyblock** server

@@ -1,3 +1,8 @@
+---
+description: >-
+  How to get and use Magic Scrolls on CraftYourTown Towny to add permanent bonuses to your gear, with limits for each one.
+---
+
 # Magic Scrolls
 
 {% hint style="info" %}

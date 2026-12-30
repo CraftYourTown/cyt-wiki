@@ -1,3 +1,8 @@
+---
+description: >-
+  How to turn on the CraftYourTown resource pack in Minecraft, so you can see our custom items, textures and cosmetics.
+---
+
 # 🛠️ Resource Packs
 
 ### **Want to enable our server's resource pack?**

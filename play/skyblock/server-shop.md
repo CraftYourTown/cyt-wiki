@@ -1,3 +1,8 @@
+---
+description: >-
+  How to buy and sell items in the CraftYourTown Skyblock server shop, including sell commands and Sell Wands.
+---
+
 # Server Shop
 
 {% hint style="info" %}

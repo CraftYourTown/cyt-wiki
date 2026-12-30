@@ -1,3 +1,8 @@
+---
+description: >-
+  How the Bank works on CraftYourTown Towny. Store your cash safely, earn interest and upgrade your bank tier.
+---
+
 # Banking
 
 {% hint style="info" %}
@@ -32,4 +37,4 @@ No, you can deposit or withdraw any amount.
 
 ### Bank menu
 
-<figure><img src="../../../.gitbook/assets/Bank_Reference.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Bank_Reference.png" alt="The Bank menu, with buttons to deposit, withdraw, view info, check interest and upgrade"><figcaption></figcaption></figure>

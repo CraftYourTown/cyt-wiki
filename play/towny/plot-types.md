@@ -1,4 +1,9 @@
-# Plot Types
+---
+description: >-
+  Every Towny plot type explained, including shop, embassy, farm, inn and jail plots, and how to set them.
+---
+
+# Towny Plot Types
 
 {% hint style="info" %}
 This feature is exclusive to our **Towny** server

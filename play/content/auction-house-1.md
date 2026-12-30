@@ -1,3 +1,8 @@
+---
+description: >-
+  How to sell items fast with Chat Auctions on CraftYourTown. Start an auction, place bids and see what it costs.
+---
+
 # Chat Auctions
 
 {% hint style="info" %}

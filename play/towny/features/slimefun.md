@@ -1,4 +1,9 @@
-# Slimefun
+---
+description: >-
+  A beginner's guide to Slimefun on CraftYourTown Towny. Learn how to start, build multiblocks and use our add-ons.
+---
+
+# Slimefun Guide
 
 {% hint style="info" %}
 This feature is exclusive to our **Towny** server

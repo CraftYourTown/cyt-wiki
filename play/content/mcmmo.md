@@ -1,3 +1,8 @@
+---
+description: >-
+  A guide to every mcMMO skill on CraftYourTown, including how to gain XP and what each ability does.
+---
+
 # mcMMO
 
 {% hint style="info" %}

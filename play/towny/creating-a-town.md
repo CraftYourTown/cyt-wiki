@@ -1,3 +1,8 @@
+---
+description: >-
+  How to create a town in Minecraft Towny, step by step. Covers the cost, claiming land, inviting players and outposts.
+---
+
 # Creating a Town
 
 {% hint style="info" %}

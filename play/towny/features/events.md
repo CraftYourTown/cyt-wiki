@@ -1,4 +1,9 @@
-# Events
+---
+description: >-
+  Envoys, weekly tournaments, Lucky Blocks and minigames on the CraftYourTown Towny server, and how to join in.
+---
+
+# Towny Events
 
 {% hint style="info" %}
 This page is for our **Towny** server

@@ -1,4 +1,9 @@
-# Getting Started
+---
+description: >-
+  New to Skyblock? Learn how to create an island, build a cobblestone generator and earn your first money on CraftYourTown.
+---
+
+# Getting Started on Skyblock
 
 {% hint style="info" %}
 This guide is for our **Skyblock** server

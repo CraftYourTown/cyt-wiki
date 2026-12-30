@@ -1,3 +1,8 @@
+---
+description: >-
+  How crates work on CraftYourTown. Find out where to get keys, how to preview rewards and what you can win.
+---
+
 # Crates
 
 {% hint style="info" %}

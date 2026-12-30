@@ -1,3 +1,8 @@
+---
+description: >-
+  See which commands each Towny town rank can use, and how mayors can give ranks to their residents.
+---
+
 # Ranks within Towns
 
 {% hint style="info" %}

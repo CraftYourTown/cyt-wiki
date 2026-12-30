@@ -1,4 +1,9 @@
-# Getting Started
+---
+description: >-
+  New to Towny? Learn how to earn money, join a town, protect your land and rank up on the CraftYourTown Minecraft server.
+---
+
+# Getting Started on Towny
 
 {% hint style="info" %}
 This guide is for our **Towny** server

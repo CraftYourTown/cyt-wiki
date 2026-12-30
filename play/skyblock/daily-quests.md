@@ -1,3 +1,8 @@
+---
+description: >-
+  How Daily Island Quests work on CraftYourTown Skyblock. Team up with your island to finish them all and earn rewards.
+---
+
 # Daily Island Quests
 
 {% hint style="info" %}

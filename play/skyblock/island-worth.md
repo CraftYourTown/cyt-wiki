@@ -1,3 +1,8 @@
+---
+description: >-
+  How island worth works on CraftYourTown Skyblock, and how to win CYT Coins on the monthly island leaderboard.
+---
+
 # Island Worth & Leaderboard
 
 {% hint style="info" %}

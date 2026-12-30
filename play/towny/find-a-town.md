@@ -1,3 +1,8 @@
+---
+description: >-
+  How to find and join a town on the CraftYourTown Towny server, including teleporting to a random open town.
+---
+
 # Find a Town
 
 {% hint style="info" %}

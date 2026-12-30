@@ -1,3 +1,8 @@
+---
+description: >-
+  Find out what your items are really selling for on CraftYourTown, and compare your Chest Shop prices with the market.
+---
+
 # Item Worth
 
 {% hint style="info" %}

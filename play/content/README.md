@@ -1,3 +1,8 @@
+---
+description: >-
+  Features you'll find on both our Towny and Skyblock Minecraft servers, including shops, crates, fishing, mcMMO and skins.
+---
+
 # 🎮 Shared Features
 
 {% hint style="info" %}

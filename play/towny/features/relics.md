@@ -1,3 +1,8 @@
+---
+description: >-
+  How to find, clean and collect Relics on CraftYourTown Towny, and earn rewards for completing sets.
+---
+
 # Relics
 
 {% hint style="info" %}
@@ -18,6 +23,6 @@ Relics are rare artefacts that you can dig up from surface blocks, such as dirt,
 
 You'll get a reward for each relic you add, and a bigger one for completing a set. Already have it? Try selling it or trading it for one you're missing.
 
-<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2).png" alt="The Relic Collection menu with six relics"><figcaption></figcaption></figure>
 
 Relics can be found all over the world, but some are more common in certain biomes. The only way to find out which is to get digging!

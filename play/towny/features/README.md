@@ -1,3 +1,8 @@
+---
+description: >-
+  Features exclusive to the CraftYourTown Towny server, including Slimefun, jobs, quests, towers, relics and the Wizard.
+---
+
 # ✨ Towny Features
 
 {% hint style="info" %}

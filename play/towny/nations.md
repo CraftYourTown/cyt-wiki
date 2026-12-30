@@ -1,4 +1,9 @@
-# Nations
+---
+description: >-
+  How nations work in Towny on CraftYourTown. Learn how to join or create one, what it costs and which commands to use.
+---
+
+# Towny Nations
 
 {% hint style="info" %}
 This feature is exclusive to our **Towny** server

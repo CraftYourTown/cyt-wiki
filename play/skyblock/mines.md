@@ -1,4 +1,9 @@
-# Mines
+---
+description: >-
+  A guide to the Skyblock Mines on CraftYourTown, including the three floors, mob drops and what happens if you die.
+---
+
+# Skyblock Mines
 
 {% hint style="info" %}
 This feature is exclusive to our **Skyblock** server
@@ -8,7 +13,7 @@ This feature is exclusive to our **Skyblock** server
 In-Game Command: **/warp Mines**
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6).png" alt="The Skyblock Mines on CraftYourTown, a large cavern with ores, wooden stairs and mobs"><figcaption></figcaption></figure>
 
 The Mines are a great way to get gems and ores while you're settling in to your island.
 

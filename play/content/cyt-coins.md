@@ -1,3 +1,8 @@
+---
+description: >-
+  What CYT Coins are, how to get them, and how to spend them on ranks and more in the CraftYourTown store.
+---
+
 # CYT Coins & Store
 
 {% hint style="info" %}

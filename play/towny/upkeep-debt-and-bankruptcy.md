@@ -1,3 +1,8 @@
+---
+description: >-
+  How town upkeep and taxes work in Towny on CraftYourTown, and what happens if your town goes into debt or bankruptcy.
+---
+
 # Upkeep, Debt & Bankruptcy
 
 {% hint style="info" %}

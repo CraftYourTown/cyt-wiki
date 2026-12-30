@@ -1,10 +1,15 @@
+---
+description: >-
+  How to get married on the CraftYourTown Minecraft server, how to become a Priest, and the perks for married players.
+---
+
 # Marriage
 
 {% hint style="info" %}
 This feature is available on both our **Towny** and **Skyblock** servers
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (15).png" alt=""><figcaption><p>/warp Church</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (15).png" alt="Inside the CraftYourTown church, with pews and a red carpet leading to the altar"><figcaption><p>/warp Church</p></figcaption></figure>
 
 ## What is marriage?
 

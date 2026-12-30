@@ -1,3 +1,8 @@
+---
+description: >-
+  How to pick up and move mob spawners on CraftYourTown Towny using a Spawner Pickaxe, and where to get one.
+---
+
 # Spawners
 
 {% hint style="info" %}

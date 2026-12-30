@@ -1,3 +1,8 @@
+---
+description: >-
+  How to earn money with Jobs on CraftYourTown Towny, including every job, how you're paid and earning limits.
+---
+
 # Jobs
 
 {% hint style="info" %}

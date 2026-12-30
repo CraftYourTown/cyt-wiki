@@ -1,3 +1,8 @@
+---
+description: >-
+  How to vote for CraftYourTown, earn Vote Tokens, join Vote Parties and claim your free daily reward.
+---
+
 # Voting & Daily Rewards
 
 {% hint style="info" %}

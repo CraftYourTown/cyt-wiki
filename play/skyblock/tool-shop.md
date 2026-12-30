@@ -1,3 +1,8 @@
+---
+description: >-
+  Every tool in the Skyblock Tool Shop on CraftYourTown, with prices and how to use them, including the Upgradeable Hopper.
+---
+
 # Tool Shop
 
 {% hint style="info" %}

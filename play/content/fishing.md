@@ -1,3 +1,8 @@
+---
+description: >-
+  A guide to custom fishing on CraftYourTown, with 162 fish to catch, plus Augments, Entropy and fishing tournaments.
+---
+
 # Fishing
 
 {% hint style="info" %}
@@ -58,7 +63,7 @@ To apply an augment:
 2. Put your fishing rod in the left slot, and the augment in the slot next to it
 3. Click the green panel on the right to confirm
 
-<figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (11).png" alt="The Augmenter menu, used to add Augments to a fishing rod"><figcaption></figcaption></figure>
 
 ### Augment list
 

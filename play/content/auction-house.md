@@ -1,3 +1,8 @@
+---
+description: >-
+  How to buy and sell items on the CraftYourTown Auction House using cash or CYT Coins, including listing fees and tax.
+---
+
 # Auction House
 
 {% hint style="info" %}

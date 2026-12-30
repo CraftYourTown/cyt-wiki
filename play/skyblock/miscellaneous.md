@@ -1,4 +1,9 @@
-# Miscellaneous
+---
+description: >-
+  Stacked mobs and spawners, the PvP area, free food and minigames on the CraftYourTown Skyblock server.
+---
+
+# More Skyblock Features
 
 {% hint style="info" %}
 These features are exclusive to our **Skyblock** server

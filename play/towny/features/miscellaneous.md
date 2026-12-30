@@ -1,4 +1,9 @@
-# Miscellaneous
+---
+description: >-
+  How to use elevators, edit armour stands and play parkour on the CraftYourTown Towny server.
+---
+
+# More Towny Features
 
 {% hint style="info" %}
 These features are exclusive to our **Towny** server
@@ -23,4 +28,4 @@ Type `/parkour` to see our parkours, which you can complete daily!
 
 Tired of ladders and stairs? Place an iron block on one floor and another directly above or below it on a different floor, and you've made an elevator! You can add as many floors as you like, as long as the iron blocks line up.
 
-<figure><img src="../../../.gitbook/assets/Cyt_Elevator_Reference.gif" alt=""><figcaption><p>An elevator in use</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Cyt_Elevator_Reference.gif" alt="A player using an iron block elevator to move between floors"><figcaption><p>An elevator in use</p></figcaption></figure>

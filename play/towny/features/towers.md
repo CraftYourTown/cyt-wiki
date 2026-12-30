@@ -1,3 +1,8 @@
+---
+description: >-
+  A guide to the Angel, Demon and Sculk Towers on CraftYourTown Towny, including levels, rewards and Infinite Mode.
+---
+
 # Towers
 
 {% hint style="info" %}

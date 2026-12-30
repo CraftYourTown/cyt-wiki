@@ -1,4 +1,9 @@
-# Commands
+---
+description: >-
+  A list of useful Towny commands for residents, towns, plots and nations on the CraftYourTown Minecraft server.
+---
+
+# Towny Commands
 
 {% hint style="info" %}
 This feature is exclusive to our **Towny** server

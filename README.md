@@ -1,8 +1,6 @@
 ---
 description: >-
-  We're actively working on making sure this is up to date with the latest and
-  helpful information. This is new and experimental so some things may be
-  missing.
+  The official CraftYourTown Minecraft server wiki, with guides to our Towny and Skyblock servers for Java and Bedrock. Join at mc.cyt.gg.
 cover: .gitbook/assets/image (16).png
 coverY: 0
 layout:
@@ -31,7 +29,7 @@ layout:
     visible: true
 ---
 
-# 🌆 CraftYourTown
+# 🌆 CraftYourTown Minecraft Server
 
 {% hint style="success" %}
 Anyone can suggest or make changes to this Wiki by creating a pull request/issue on our GitHub [here](https://github.com/CraftYourTown/cyt-wiki)!

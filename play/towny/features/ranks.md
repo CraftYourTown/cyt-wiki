@@ -1,3 +1,8 @@
+---
+description: >-
+  Every rankup on CraftYourTown Towny from Rank I to Rank X, with full costs, requirements and what you unlock.
+---
+
 # Rankups
 
 {% hint style="info" %}

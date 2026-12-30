@@ -1,3 +1,8 @@
+---
+description: >-
+  Upgrade enchantments past vanilla limits with the Wizard on CraftYourTown Towny. See max levels, costs and risks.
+---
+
 # Wizard
 
 {% hint style="info" %}
@@ -14,7 +19,7 @@ The Wizard upgrades and repairs your enchantment books in exchange for Ancient C
 
 ### How to use the Wizard
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt="The Wizard upgrade menu for upgrading enchanted books"><figcaption></figcaption></figure>
 
 1. Place the book you want to upgrade in the purple slot
 2. Hover over the red bar to see how many Ancient Coins you need
@@ -28,7 +33,7 @@ You can find Ancient Coins while mining or digging, even if you don't have the m
 
 You may also find Ancient Coin Fragments, which you can craft into Ancient Coins at a crafting table.
 
-<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt="The crafting recipe for an Ancient Coin, using four fragments"><figcaption></figcaption></figure>
 
 Enchanted Ancient Coins are an ultra-rare drop, and can also be won from crates and daily rewards. Each one guarantees a single successful upgrade or repair.
 

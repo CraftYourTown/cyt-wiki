@@ -1,3 +1,8 @@
+---
+description: >-
+  Everything you need to join, build and run a town on the CraftYourTown Towny Minecraft server.
+---
+
 # 🏡 How to use Towny
 
 {% hint style="info" %}

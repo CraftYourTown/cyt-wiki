@@ -1,3 +1,8 @@
+---
+description: >-
+  Guides to the CraftYourTown Skyblock server, including islands, minions, mines, shops and daily quests.
+---
+
 # 🏝️ Skyblock
 
 {% hint style="info" %}

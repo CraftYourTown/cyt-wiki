@@ -1,3 +1,8 @@
+---
+description: >-
+  How mob caps work on CraftYourTown Towny, including the limit for each group of mobs and how to check an area.
+---
+
 # Mob Caps
 
 {% hint style="info" %}

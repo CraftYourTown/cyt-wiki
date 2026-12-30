@@ -1,4 +1,9 @@
-# Costs
+---
+description: >-
+  What everything costs in Towny on CraftYourTown, including creating a town or nation, claiming land and daily upkeep.
+---
+
+# Towny Costs
 
 {% hint style="info" %}
 This feature is exclusive to our **Towny** server

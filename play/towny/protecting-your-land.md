@@ -1,3 +1,8 @@
+---
+description: >-
+  How to protect your land in Towny. Set plot permissions, trust friends and control who can build or open your chests.
+---
+
 # Protecting Your Land
 
 {% hint style="info" %}
