@@ -6,6 +6,10 @@ These features are available on both our **Towny** and **Skyblock** servers
 
 Looking for something that's only on one server? Take a look at [Towny Features](../towny/features/README.md) or [Skyblock](../skyblock/README.md).
 
+{% content-ref url="cyt-coins.md" %}
+[cyt-coins.md](cyt-coins.md)
+{% endcontent-ref %}
+
 {% content-ref url="auction-house.md" %}
 [auction-house.md](auction-house.md)
 {% endcontent-ref %}

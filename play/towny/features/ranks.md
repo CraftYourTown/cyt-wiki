@@ -20,6 +20,6 @@ Type `/ranks` and click "In-game Rankups" to see your objectives and what each r
 
 ### Store Ranks
 
-Store ranks are bought with coins, which you can purchase on our [Store](https://store.craftyourtown.com).
+Store ranks are bought with [CYT Coins](../../content/cyt-coins.md), which you can purchase on our [Store](https://store.craftyourtown.com).
 
 Type `/store` and click "Store Ranks" for more info!

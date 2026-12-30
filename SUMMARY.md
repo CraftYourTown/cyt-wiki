@@ -33,6 +33,7 @@
   * [Minions](play/skyblock/minions.md)
   * [Mines](play/skyblock/mines.md)
 * [🎮 Shared Features](play/content/README.md)
+  * [CYT Coins & Store](play/content/cyt-coins.md)
   * [Auction House](play/content/auction-house.md)
   * [Chat Auctions](play/content/auction-house-1.md)
   * [Chest Shops](play/content/chest-shops.md)
