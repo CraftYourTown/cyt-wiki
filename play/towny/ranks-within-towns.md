@@ -9,7 +9,7 @@ description: >-
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-Each rank gives you access to more commands. Mayors can set ranks with `/town rank add <name> <rank>`.
+Each rank gives you access to more commands. Mayors can set ranks with `/town rank add <name> <rank>`, or from the [town menu](menus.md#town-menu).
 
 ## Nomad (no town)
 

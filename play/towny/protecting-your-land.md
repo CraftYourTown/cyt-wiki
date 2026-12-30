@@ -11,6 +11,10 @@ This feature is exclusive to our **Towny** server
 
 Land in a town is protected, and permissions decide who can do what on it. You can only change the permissions of plots you own, unless you help to run the town.
 
+{% hint style="success" %}
+Just want to let someone build? Stand in your plot, type `/plot menu`, then click **Trusted Players**. See [Towny Menus](menus.md#plot-menu) for more!
+{% endhint %}
+
 ### What are the permissions?
 
 Each plot has four permissions:

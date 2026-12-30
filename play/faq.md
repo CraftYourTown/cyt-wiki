@@ -53,6 +53,9 @@ description: >-
 **Q: I'm new, where do I start?**\
 **A:** See our [Getting Started](towny/getting-started.md) guide!
 
+**Q: Is there an easier way to use Towny than typing commands?**\
+**A:** Yes! Type `/tm` to open the Towny Menu. See [Towny Menus](towny/menus.md) for what each button does.
+
 **Q: How do I stop people touching my things?**\
 **A:** Stand in your plot and type `/plot perm` to see who can do what, then see [Protecting Your Land](towny/protecting-your-land.md) to change it.
 

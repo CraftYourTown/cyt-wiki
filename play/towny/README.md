@@ -9,10 +9,14 @@ description: >-
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-Everything you need to join, build and run a town. If you're new, start with **Getting Started**!
+Everything you need to join, build and run a town. If you're new, start with **Getting Started**! Not a fan of commands? Type `/tm` in-game to use the **Towny Menus** instead.
 
 {% content-ref url="getting-started.md" %}
 [getting-started.md](getting-started.md)
+{% endcontent-ref %}
+
+{% content-ref url="menus.md" %}
+[menus.md](menus.md)
 {% endcontent-ref %}
 
 {% content-ref url="find-a-town.md" %}

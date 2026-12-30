@@ -9,8 +9,13 @@ description: >-
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
+{% hint style="success" %}
+Many of these can be done from a menu instead. Type `/tm` to open it, or see [Towny Menus](menus.md)!
+{% endhint %}
+
 ## **Towny Commands**
 
+* **/tm** - Opens the Towny menu, which leads to the town, plot, resident and nation menus
 * **/towny** - Towny general help command
 * **/towny ?** - Towny (not town, nation or resident) command list
 * **/towny map** - Displays a map of the nearby chunks (townblocks) and highlights claimed ones
@@ -22,6 +27,7 @@ This feature is exclusive to our **Towny** server
 
 All /town commands can be shortened with /t.
 
+* **/town menu** - Opens the town menu
 * **/town** - Shows your current town information
 * **/town ?** - Shows town (not towny, nation or resident) command list
 * **/town (name)** - Shows the information on the specified town
@@ -65,6 +71,7 @@ See [Nations](nations.md#nation-commands).
 
 ## **Plot Commands**
 
+* **/plot menu** - Opens a menu for the plot you're stood in
 * **/plot ?** - Shows command list
 * **/plot set** - Shows plot settings options (see [Plot Types](plot-types.md) for the types you can use)
 * **/plot perm** - Shows the permissions of the plot you're stood in
@@ -81,6 +88,7 @@ See [Nations](nations.md#nation-commands).
 
 All /resident commands can be shortened with /res.
 
+* **/resident menu** - Opens a menu to manage your friends
 * **/resident** - Shows your Towny overview
 * **/resident ?** - Brings up resident help screen
 * **/resident (name)** - Brings up (name)'s Towny overview

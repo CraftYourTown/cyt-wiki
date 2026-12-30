@@ -10,6 +10,7 @@
 
 * [🏡 How to use Towny](play/towny/README.md)
   * [Getting Started on Towny](play/towny/getting-started.md "Getting Started")
+  * [Towny Menus](play/towny/menus.md "Menus")
   * [Find a Town](play/towny/find-a-town.md)
   * [Creating a Town](play/towny/creating-a-town.md)
   * [Protecting Your Land](play/towny/protecting-your-land.md)

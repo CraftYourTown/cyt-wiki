@@ -11,6 +11,10 @@ This guide is for our **Towny** server
 
 New here? Follow these steps to earn your first money, find a home and start ranking up.
 
+{% hint style="success" %}
+Don't want to learn lots of commands? Type `/tm` to manage your town, plots and friends from a [menu](menus.md) instead!
+{% endhint %}
+
 ### Step 1: Join the server
 
 * **Java:** `mc.cyt.gg`
@@ -30,13 +34,13 @@ Joining a town is the easiest way to start, as you'll get protected land and peo
 
 1. Type `/t rtp` to visit a random town that's open to new members
 2. If you like it, type `/t join <town>`
-3. Stand on a plot that's for sale and type `/plot claim`
+3. Stand on a plot that's for sale and type `/plot claim`, or click **Claim Plot** in `/plot menu`
 
 See [Find a Town](find-a-town.md) for other ways to look. If you'd rather be in charge, you'll need at least $10,000 - see [Creating a Town](creating-a-town.md).
 
 ### Step 4: Protect your things
 
-Check who can build and open chests on your plot by standing in it and typing `/plot perm`. [Protecting Your Land](protecting-your-land.md) explains how to change it and how to let your friends in.
+Check who can build and open chests on your plot by standing in it and typing `/plot perm`. To let a friend build there, type `/plot menu` and click **Trusted Players**. [Protecting Your Land](protecting-your-land.md) explains how to change everything else.
 
 ### Step 5: Rank up
 

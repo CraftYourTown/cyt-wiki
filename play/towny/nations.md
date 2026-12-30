@@ -54,6 +54,7 @@ To grow your nation, type `/n invite <town>`. More members means more bonus town
 All /nation commands can be shortened with /n.
 
 * **/n** - Shows your nation's information
+* **/n menu** - Opens the [nation menu](menus.md#nation-menu)
 * **/n \<nation>** - Shows another nation's information
 * **/n list** - Lists every nation
 * **/n online** - Shows which members are online

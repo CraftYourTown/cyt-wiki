@@ -9,7 +9,7 @@ description: >-
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-Plot types change what a plot can be used for. To set one, stand in the plot and type **/plot set \<type>**, using one of the types below.
+Plot types change what a plot can be used for. To set one, stand in the plot and type **/plot set \<type>**, using one of the types below. You can also choose one in **/plot menu** by clicking **Plot Set**, then **Set plot type**.
 
 * **Arena** - PvP and friendly fire are always on, and town health regeneration is off.
 * **Bank** - Made for **/t deposit** and **/t withdraw**. You don't need one on CYT, as these commands work anywhere.
