@@ -12,6 +12,8 @@ In-Game Commands: **/coins** and **/store**
 
 CYT Coins are our premium currency. You can spend them on ranks, crate keys and more in the in-game store, or use them to trade in the [Auction House](auction-house.md).
 
+Your coins are shared between Towny and Skyblock, so you can spend the same balance on either server. You also keep them when a server resets for a new version.
+
 Type `/coins` to see how many you have.
 
 {% hint style="warning" %}
@@ -89,6 +91,14 @@ You can buy keys for our crates, such as Mango Keys and Clover Keys.
 
 Type `/ah` to browse items that other players are selling for coins. Unlike cash sales, there's **no tax** when an item sells for coins, but the usual **$100** listing fee still applies. Prices in coins are always whole numbers.
 
+### How do I send coins to someone?
+
+Type `/coins pay <player> <amount>`. They need to be online on the same server as you, and the smallest amount you can send is 1 coin.
+
+{% hint style="warning" %}
+Coins are sent straight away, so check the name and amount before you press enter!
+{% endhint %}
+
 ### How do I buy a gift?
 
 1. Type `/buyfor <player>`, or click your head at the top of your cart and type their name in chat
@@ -99,6 +109,7 @@ They need to be online, with enough space in their inventory. To go back to buyi
 ### Useful Commands
 
 * **/coins** - See how many CYT Coins you have
+* **/coins pay \<player> \<amount>** - Send coins to someone
 * **/store** - Open the store (`/buy` and `/donate` work too)
 * **/store cart** - Open your cart
 * **/store my-history** - See what you've bought
