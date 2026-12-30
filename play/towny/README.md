@@ -33,3 +33,7 @@ This feature is exclusive to our **Towny** server
 {% content-ref url="commands.md" %}
 [commands.md](commands.md)
 {% endcontent-ref %}
+
+{% content-ref url="features/README.md" %}
+[features/README.md](features/README.md)
+{% endcontent-ref %}

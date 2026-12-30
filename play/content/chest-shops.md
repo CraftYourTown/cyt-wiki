@@ -1,12 +1,18 @@
 # Chest Shops
 
 {% hint style="info" %}
-In-Game Command: **N/A**
+This feature is available on both our **Towny** and **Skyblock** servers
+{% endhint %}
+
+{% hint style="info" %}
+In-Game Command: **/qs help**
 {% endhint %}
 
 ### **What are Chest Shops?**
 
-**Chest Shops** are the best way to buy and sell large amounts of items on the server, especially when you have a [Player Warp](player-warps.md) for people to visit and use those shops. **These shops support all items on the server**, including custom items here on CYT!
+**Chest Shops** are the best way to buy and sell large amounts of items. They support every item on the server, including custom items!
+
+On Towny, you can also set up a [Player Warp](../towny/features/player-warps.md) to make your shops easy to visit.
 
 {% hint style="warning" %}
 There is a **15%** tax on all shop transactions, a **£10** fee to create a shop, and a **£50** fee to change the price of an existing shop.
@@ -20,37 +26,39 @@ Want to keep your prices competitive? Type **/iworth shops** to compare all of y
 
 You will need:
 
-* A Chest/Barrel
-* One or more of the items you wish to buy/sell
+* A chest or barrel
+* At least one of the item you want to buy or sell
 
 #### Steps:
 
-1. Place a chest where you want your shop to be
-2. Crouch and punch the chest with the item you wish to sell/buy
-3. Type how much you intend to sell/buy for
-4. (_If Selling_) Put at least one of the items you want to sell in the chest
-5. (_Optional_) To change from selling to buying (or vice-versa), right-click the shop sign and click the messages to change the settings.
+1. Place the chest or barrel where you want your shop to be
+2. Crouch and punch it while holding the item
+3. Type your price in chat
+4. (_If selling_) Put the items you want to sell in the chest
+5. (_Optional_) To switch between selling and buying, right-click the shop sign and click the option in chat
 
-Alternatively, you may use the various quickshop commands to create and manage your shops. For a full list of available commands, use `/qs help` while in-game.
+You can also manage your shops with commands. Type `/qs help` for the full list.
 
 <details>
 
 <summary>Chest Shop Commands</summary>
 
-* **/qs price \[price]** - Set the price of your shop. (Whilst looking at the sign)
-* **/qs amount \[amount]** - Set the amount of items to sell/buy. (Whilst looking at the sign)
-* **/qs buy|sell** - Change the shop to sell/buy mode. (Whilst looking at the sign)
-* **/qs item** - Change the shop to sell/buy the item you are holding. (Whilst looking at the sign)
-* **/qs staff add|clear|del|list \[player]** - Shop staff management. (Whilst looking at the sign)
-* **/qs find \[item]** - Find a shop selling an item.
-* **/qs transfer \[player]** - Transfer all of your shops to a player.
-* **/qs toggledisplay** - Disable/Enable item display.
+Look at the shop's sign when using these:
+
+* **/qs price \<price>** - Change the price
+* **/qs buy** or **/qs sell** - Switch between buying and selling
+* **/qs item** - Change the shop's item to the one you're holding
+* **/qs staff add|del|list|clear \[player]** - Manage the shop's staff
+* **/qs transferownership \<player>** - Give the shop to another player
+
+You can use these anywhere:
+
+* **/qs find \<item>** - Find a shop selling an item
+* **/qs transferall \<player>** - Give all of your shops to another player
+* **/qs toggledisplay** - Show or hide the floating shop items
 
 </details>
 
-## Buying/Selling to a Chest Shop
+## Using a Chest Shop
 
-To interact with a chest shop, you have two options:
-
-* Punch the shop sign and input in chat the amount of that item you wish to buy/sell.
-* Use the command `/qs amount <quantity>`
+Punch the shop sign, then type how many you'd like to buy or sell in chat. You can also type `/qs amount <quantity>` after punching the sign.

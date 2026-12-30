@@ -10,25 +10,27 @@ In-Game Command: **/warp Wizard**
 
 ## What is the Wizard?
 
-The Wizard is your go-to to upgrade or repair your enchantment books.
+The Wizard upgrades and repairs your enchantment books in exchange for Ancient Coins.
 
-### How to use the GUI
+### How to use the Wizard
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-To use the above GUI, all you need to do is place the book you want to upgrade in the purple slot, hover over the red bar and it'll tell you how many ancient coins you need. If you have enough, put them in the yellow slot and you'll be able to upgrade the enchantment.
+1. Place the book you want to upgrade in the purple slot
+2. Hover over the red bar to see how many Ancient Coins you need
+3. Put the coins in the yellow slot, then upgrade your book
 
-To reduce the risk-level of the upgrade failing, you can add more coins - the red/green bar will tell you how many.
+You can add extra coins to lower the risk of the upgrade failing. The red/green bar tells you how many.
 
 ### How do I get Ancient Coins?
 
-You can get ancient coins from mining or digging - you don't need to be in the relevant job to get the drops.
+You can find Ancient Coins while mining or digging, even if you don't have the matching job.
 
-You may come across Ancient Coin Fragments, these can be crafted into usable ancient coins via a crafting table.
+You may also find Ancient Coin Fragments, which you can craft into Ancient Coins at a crafting table.
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
-Enchanted Ancient Coins are an ultra-rare drop (also included in crate & daily rewards) that are a one-time use, guaranteed 100% successful upgrade or repair.
+Enchanted Ancient Coins are an ultra-rare drop, and can also be won from crates and daily rewards. Each one guarantees a single successful upgrade or repair.
 
 ## Enchantment Upgrades
 

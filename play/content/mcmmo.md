@@ -1,28 +1,29 @@
 # mcMMO
 
 {% hint style="info" %}
+This feature is available on both our **Towny** and **Skyblock** servers
+{% endhint %}
+
+{% hint style="info" %}
 In-Game Command: **/mcmmo**
 {% endhint %}
 
 ### **What is mcMMO?**
 
-One of the features of CYT is mcMMO, which is a plugin that gives you extra abilities for doing different skills. For a better understanding of the plugin and all its features, continue reading and click on the skill you want expanded information on!
+mcMMO lets you level up skills just by playing, from mining and fishing to combat. Each skill has its own abilities, which get stronger as you level up.
 
-### Gathering Skills:
+Abilities marked **(active)** need to be activated and then recharge after use. The rest work automatically or when you do the action described. Click a skill below to see what it does.
+
+### Gathering Skills
 
 <details>
 
 <summary>Excavation</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Dig with a shovel. Finding treasures also gives you XP - the rarer the treasure, the more you get.
 
-By digging things with a shovel, alternatively one of its skills gives you treasures, those treasures give you excavation experience depending on rarity!
-
-#### Skills:
-
-Giga Drill Breaker (Active): 3x treasure drop rate, 3x experience and adds +5 efficiency to the shovel you are using, to activate it right click with your shovel out and then start digging!
-
-Archaeology: It will drop you treasures depending on your level and what you are digging, for example, soul sand will drop different stuff to sand or dirt, the higher your level the rarer drops you get!
+* **Giga Drill Breaker (active)** - Right-click with a shovel, then start digging. Gives you 3x treasure drops, 3x XP, and +5 Efficiency.
+* **Archaeology** - Find treasures while digging. Your level and the type of block decide what you can find, with rarer drops at higher levels.
 
 </details>
 
@@ -30,23 +31,14 @@ Archaeology: It will drop you treasures depending on your level and what you are
 
 <summary>Fishing</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Catch fish. Rarer fish and Treasure Hunter items give you more XP.
 
-From fishing, each fish gives different experience, the rarer the better, and you also get more experience depending on treasure hunter's item rarity!
-
-#### Skills:
-
-Fisherman's Diet: Gives you more hunger bars when eating fished foods
-
-Ice Fishing: Breaks block of ice when your fishing into it, to allow you to fish effectively in ice/snow biomes
-
-Magic Hunter: Allows you to get enchanted items when fishing
-
-Master Angler: Improves chance of getting a bite (Reducing the time waiting for your bobber to get a catch)
-
-Treasure Hunter: Gives you treasures, ranked common, uncommon, rare, epic, legendary and mythic, as you level up you have more chances for higher rarities, allowing you to get a lot of different drops!
-
-Shake: Allows you to use a fishing rod on mobs, giving you their drops and damaging them
+* **Fisherman's Diet** - Fish restore more hunger when eaten.
+* **Ice Fishing** - Cast your rod at ice to break a hole in it, so you can fish in icy biomes.
+* **Magic Hunter** - Gives you a chance to catch enchanted items.
+* **Master Angler** - Fish bite more quickly.
+* **Treasure Hunter** - Catch treasures, from common up to mythic. Higher levels give you a better chance of rarer ones.
+* **Shake** - Use your fishing rod on mobs to damage them and shake items loose.
 
 </details>
 
@@ -54,25 +46,15 @@ Shake: Allows you to use a fishing rod on mobs, giving you their drops and damag
 
 <summary>Herbalism</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Harvest fully grown crops and plants. Tall plants, such as sugar cane and cactus, give you XP for each block.
 
-You gain experience from farming fully grown crops, the experience varies based on plant and it stacks for sugarcane, cactus and glow berries, basically anything that grows multiple blocks tall
-
-#### Skills:
-
-Double drops: Gives you double drops when you farm crops
-
-Verdant Bounty: Gives you triple drops when you farm crops (This unlocks at 1000, and scales past it, one of the few skills which does this.)
-
-Farmer's Diet: Gives you more hunger restored from eating farming products
-
-Green Terra: This is an active skill, activate using right click (on air) with a hoe, then start farming, it triples your drops
-
-Green Thumb: This ability allows you to transform dirt/cobble/stone brick into their plant counterpart by right clicking them with seeds
-
-Green Thumb (Passive): Allows you to auto replant from your inventory when you have the crop/seed in your inventory and you break it with a hoe
-
-Hylian Luck: Gives a small chance to find items when breaking with a sword. (This applies to grass, saplings and stuff in the wild)
+* **Double Drops** - Gives you a chance of double drops from crops.
+* **Verdant Bounty** - Gives you a chance of triple drops from crops. Unlocks at level 1000 and keeps improving after that.
+* **Farmer's Diet** - Farmed food restores more hunger when eaten.
+* **Green Terra (active)** - Right-click the air with a hoe, then start farming. Gives you triple drops.
+* **Green Thumb** - Right-click dirt, cobblestone or stone bricks with seeds to turn them into their grassy or mossy version.
+* **Green Thumb (passive)** - Replants crops that you break with a hoe, using seeds from your inventory.
+* **Hylian Luck** - Gives you a small chance to find items when breaking wild plants, such as grass and saplings, with a sword.
 
 </details>
 
@@ -80,17 +62,11 @@ Hylian Luck: Gives a small chance to find items when breaking with a sword. (Thi
 
 <summary>Mining</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Mine blocks. Ores give you the most XP.
 
-You get experience when you mine, and even more experience when you mine ores!
-
-#### Skills:
-
-Double Drops: This gives you double drops when you mine
-
-Super Breaker: Grants +5 Efficiency to the pickaxe you are using, and chance for triple drop, to activate this right click when using a pickaxe and start mining!
-
-Mother Lode: Gives you triple drop chance when mining (This unlocks at 1000, and scales past it, one of the few skills)
+* **Super Breaker (active)** - Right-click with a pickaxe, then start mining. Gives you +5 Efficiency and a chance of triple drops.
+* **Double Drops** - Gives you a chance of double drops.
+* **Mother Lode** - Gives you a chance of triple drops. Unlocks at level 1000 and keeps improving after that.
 
 </details>
 
@@ -98,43 +74,28 @@ Mother Lode: Gives you triple drop chance when mining (This unlocks at 1000, and
 
 <summary>Woodcutting</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Chop down trees. Each type of tree gives a different amount of XP.
 
-Chop trees, different trees give different experience
-
-#### Skills:
-
-Knock On Wood: DISABLED (it uses tree feller)
-
-Harvest Lumber: Gives you double drop chance
-
-Leaf Blower: When using an axe, instantly break any leaves in your way
-
-Tree Feller: DISABLED due to adverse server effects
-
-Clean Cuts: Gives you triple drop chance
+* **Harvest Lumber** - Gives you a chance of double drops.
+* **Clean Cuts** - Gives you a chance of triple drops.
+* **Leaf Blower** - Instantly breaks leaves when using an axe.
+* **Tree Feller** - Disabled, as it affects server performance.
+* **Knock on Wood** - Disabled, as it relies on Tree Feller.
 
 </details>
 
-### Combat Skills:
+### Combat Skills
 
 <details>
 
 <summary>Archery</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with a bow. The more damage you do, the more XP you get.
 
-Gives you experience based on how much damage you cause with a bow and arrow
-
-#### Skills:
-
-Arrow Retrieval: Automatically get your arrows back when you shoot (without infinity)
-
-Daze: Disorient players and deal extra damage
-
-Skill Shot: Increases damage done with bows
-
-Archery Limit Break: Also increases damage done with your bow
+* **Skill Shot** - Increases your damage with bows.
+* **Archery Limit Break** - Increases your damage against tough opponents.
+* **Daze** - Disorients players and deals extra damage.
+* **Arrow Retrieval** - Gives you a chance to get your arrows back.
 
 </details>
 
@@ -142,23 +103,14 @@ Archery Limit Break: Also increases damage done with your bow
 
 <summary>Axes</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with an axe. The more damage you do, the more XP you get.
 
-Gives you experience based on how much damage you cause with an axe
-
-#### Skills:
-
-Axe Mastery: Adds bonus damage
-
-Axes Limit Break: Increases damage done with axes
-
-Critical Strikes: Chance for double damage
-
-Greater Impact: Deal bonus damage to unarmored foes
-
-Skull Splitter: This active skill allows you to do an AoE hit, to use it right click with your axe and start swinging on your foes.
-
-Armor Impact: Disabled
+* **Skull Splitter (active)** - Right-click with an axe, then start attacking. Your hits damage nearby enemies too.
+* **Axe Mastery** - Adds bonus damage.
+* **Axes Limit Break** - Increases your damage against tough opponents.
+* **Critical Strikes** - Gives you a chance to deal double damage.
+* **Greater Impact** - Deals bonus damage to enemies without armour.
+* **Armour Impact** - Disabled.
 
 </details>
 
@@ -166,17 +118,11 @@ Armor Impact: Disabled
 
 <summary>Crossbows</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with a crossbow. The more damage you do, the more XP you get.
 
-Gives you experience based on how much damage you cause with a crossbow
-
-#### Skills:
-
-Crossbows Limit Break: Increased damage on tough opponents
-
-Trick Shot: Makes your arrows bounce at steep angles
-
-Powered Shot: Increases damage done with crossbows
+* **Powered Shot** - Increases your damage with crossbows.
+* **Crossbows Limit Break** - Increases your damage against tough opponents.
+* **Trick Shot** - Arrows bounce when they hit a surface at a steep angle.
 
 </details>
 
@@ -184,17 +130,11 @@ Powered Shot: Increases damage done with crossbows
 
 <summary>Maces</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with a mace. The more damage you do, the more XP you get.
 
-Gives you experience based on how much damage you cause with a mace
-
-#### Skills:
-
-Maces Limit Break: Increased damage against tough opponents
-
-Crush: Adds bonus damage to your attacks
-
-Cripple: Gives slowness to enemies you cripple
+* **Crush** - Adds bonus damage.
+* **Maces Limit Break** - Increases your damage against tough opponents.
+* **Cripple** - Gives you a chance to slow enemies.
 
 </details>
 
@@ -202,21 +142,13 @@ Cripple: Gives slowness to enemies you cripple
 
 <summary>Swords</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with a sword. The more damage you do, the more XP you get.
 
-Gives you experience based on how much damage you cause with a sword
-
-#### Skills:
-
-Counter Attack: Reflect a portion of damage when attacked (You must have your sword out)
-
-Rupture: Apply a damage over time effect on enemies you rupture
-
-Serrated Strikes: Deal part of your damage in an AoE with a chance to apply rupture, this is an active skill, right click using a sword then start swinging on your foes
-
-Stab: You stab harder, adds bonus damage to your attacks.
-
-Swords Limit Break: Increased damage against tough opponents
+* **Serrated Strikes (active)** - Right-click with a sword, then start attacking. Your hits also damage nearby enemies, with a chance to apply Rupture.
+* **Counter Attack** - Reflects some of the damage you take while holding a sword.
+* **Rupture** - Gives you a chance to make enemies take damage over time.
+* **Stab** - Adds bonus damage.
+* **Swords Limit Break** - Increases your damage against tough opponents.
 
 </details>
 
@@ -224,31 +156,18 @@ Swords Limit Break: Increased damage against tough opponents
 
 <summary>Taming</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Tame animals, and let them fight for you.
 
-You get experience from taming mobs and when they deal damage to your enemies.
-
-#### Skills:
-
-Beast Lore: Hitting your pets with a bone allows you to check their HP
-
-Call of the Wild: Summon an animal to your side
-
-Environmentally Aware: Makes your tames immune to fall damage, teleport to you on cactus or lava damage
-
-Fast Food Service: Chance for wolves to heal on attack
-
-Gore: Critical strike that applies rupture (from Swords)
-
-Holy Hound: Healed by magic and poison instead of being damaged.
-
-Pummel: Your wolves have a chance of knocking back foes
-
-Sharpened Claws: Adds bonus damage to your tames
-
-Shock Proof: Explosive damage reduction
-
-Thick Fur: Damage reduction, fire resistance
+* **Beast Lore** - Hit an animal with a bone to check its health.
+* **Call of the Wild** - Summons an animal to your side.
+* **Environmentally Aware** - Your pets don't take fall damage, and teleport to you if they're hurt by cactus or lava.
+* **Fast Food Service** - Gives your wolves a chance to heal when they attack.
+* **Gore** - Gives your pets a chance to land a critical hit that applies Rupture.
+* **Holy Hound** - Magic and poison heal your pets instead of hurting them.
+* **Pummel** - Gives your wolves a chance to knock enemies back.
+* **Sharpened Claws** - Your pets deal bonus damage.
+* **Shock Proof** - Your pets take less damage from explosions.
+* **Thick Fur** - Your pets take less damage and resist fire.
 
 </details>
 
@@ -256,15 +175,10 @@ Thick Fur: Damage reduction, fire resistance
 
 <summary>Tridents</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with a trident. The more damage you do, the more XP you get.
 
-Gain experience based on how much damage you do with a trident
-
-#### Skills:
-
-Impale: Increases damage done with tridents
-
-Tridents Limit Break: Increases damage against tough opponents
+* **Impale** - Increases your damage with tridents.
+* **Tridents Limit Break** - Increases your damage against tough opponents.
 
 </details>
 
@@ -272,43 +186,28 @@ Tridents Limit Break: Increases damage against tough opponents
 
 <summary>Unarmed</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Deal damage with your fists. The more damage you do, the more XP you get.
 
-You get experience based on damage with your fist
-
-#### Skills:
-
-Arrow Deflect: Chance to deflect arrows
-
-Berserk: Increased damage, breaks weak materials, to use right click with your fist and attack your foes or break weak materials.
-
-Block Cracker: When using berserk on blocks like Stone Brick, you transform them into the cracked variant
-
-Steel Arm Style: Increased damage with your fist
-
-Iron Grip: Prevents you from being disarmed (Not useful due to disarming being disabled)
-
-Disarming: Disabled
-
-Unarmed Limit Break: Increased damage against tough opponents
+* **Berserk (active)** - Right-click with an empty hand, then start attacking. Increases your damage and lets you break weak blocks.
+* **Block Cracker** - Turns blocks such as stone bricks into their cracked version while using Berserk.
+* **Steel Arm Style** - Increases your damage with your fists.
+* **Unarmed Limit Break** - Increases your damage against tough opponents.
+* **Arrow Deflect** - Gives you a chance to deflect arrows.
+* **Disarm** - Disabled.
+* **Iron Grip** - Stops you from being disarmed, so it has no effect while Disarm is disabled.
 
 </details>
 
-### Misc Skills:
+### Misc Skills
 
 <details>
 
 <summary>Acrobatics</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Take fall damage, or dodge attacks.
 
-You get experience based on fall damage or successful dodges
-
-#### Skills:
-
-Dodge: Chance to reduce damage by half
-
-Roll: If you hold sneak when you fall, it will reduce fall damage, if you press shift in the last moments it might do a graceful roll which reduces it further.
+* **Dodge** - Gives you a chance to halve the damage from an attack.
+* **Roll** - Gives you a chance to take less fall damage. Hold sneak as you land for a Graceful Roll, which reduces it even more.
 
 </details>
 
@@ -316,15 +215,10 @@ Roll: If you hold sneak when you fall, it will reduce fall damage, if you press 
 
 <summary>Alchemy</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Brew potions. More advanced potions give you more XP.
 
-You get experience from brewing potions, the more advanced it is, the more experience you gain.
-
-#### Skills:
-
-Catalysis: Increases potion brewing speed
-
-Concoctions: Allows you to create custom potions using different ingredients.
+* **Catalysis** - Brews potions more quickly.
+* **Concoctions** - Lets you brew custom potions using different ingredients.
 
 </details>
 
@@ -332,17 +226,11 @@ Concoctions: Allows you to create custom potions using different ingredients.
 
 <summary>Repair</summary>
 
-#### How do I gain experience?
+**How to gain XP:** Hold a damaged item and right-click an iron block to repair it. Better items and bigger repairs give you more XP.
 
-You gain experience by repairing things, by right clicking them on an iron block, the more you repair from those the more experience you gain along with the better the item, the more experience you get.
-
-#### Skills:
-
-Arcane Forging: Repair enchanted item, with a chance of losing the enchant or lowering its level, the higher your level, the less likely for adverse effects.
-
-Repair Mastery: Increases repair amount per operation
-
-Super Repair: Double effectiveness of repair
+* **Repair Mastery** - Repairs more durability each time.
+* **Super Repair** - Gives you a chance to double a repair.
+* **Arcane Forging** - Lets you repair enchanted items, with a chance of losing or lowering their enchantments. The risk drops as you level up.
 
 </details>
 
@@ -350,15 +238,10 @@ Super Repair: Double effectiveness of repair
 
 <summary>Salvage</summary>
 
-#### How do I gain experience?
+**How to gain XP:** You can't level this up directly. Your level is the average of your **Repair** and **Fishing** levels.
 
-This is a child skill, this will add up (Repair+Fishing) then divide by 2.
-
-#### Skills:
-
-Scrap Collector: Salvage resources spent on the item by right clicking on a gold block, this is toggleable in /toggle
-
-Arcane Salvage: When salvaging, gives you a chance of salvaging the enchants.
+* **Scrap Collector** - Right-click a gold block with an item to break it down into its materials. You can turn this on or off in **/toggle**.
+* **Arcane Salvage** - Gives you a chance to keep the enchantments from items you salvage.
 
 </details>
 
@@ -366,20 +249,14 @@ Arcane Salvage: When salvaging, gives you a chance of salvaging the enchants.
 
 <summary>Smelting</summary>
 
-#### How do I gain experience?
+**How to gain XP:** You can't level this up directly. Your level is the average of your **Mining** and **Repair** levels.
 
-This is a child skill, this will add up (Mining+Repair) then divide by 2.
-
-#### Skills:
-
-Fuel Efficiency: Increases burn time of fuel used in furnaces when smelting
-
-Second Smelt: Gives a chance of doubling the smelted item
-
-Vanilla XP Multiplier: While this isn't a skill, it falls in smelting, it increases XP gained from smelting resources.
+* **Fuel Efficiency** - Fuel lasts longer in your furnaces.
+* **Second Smelt** - Gives you a chance to double the smelted item.
+* **Vanilla XP Multiplier** - Increases the vanilla XP you get from smelting.
 
 </details>
 
 {% hint style="info" %}
-For more information on this feature, check out [this site](https://mcmmo.fandom.com/wiki/McMMO_Wiki) on all things mcMMO!
+For more detail, take a look at the [mcMMO Wiki](https://mcmmo.fandom.com/wiki/McMMO_Wiki).
 {% endhint %}

@@ -8,8 +8,8 @@ This feature is exclusive to our **Towny** server
 
 #### **Requirements:**
 
-£10,000 Cash (to make the town)\
-Around £5,000-£10,000 extra cash for claiming land and initial upkeep
+* £10,000 cash to make the town
+* Around £7,500-£10,000 extra cash for claiming land and your first few days of upkeep
 
 #### **Step 1: Making the town**
 
@@ -17,32 +17,33 @@ Stand where you want the town spawn to be, and type `/t new <town name>` (spaces
 
 #### **Step 2: Funding your town**
 
-You've created your town, but now we need to fund it to make sure it doesn't go bankrupt! Do `/t deposit <amount>` - we recommend around £7,500-£10,000 to get started.
+Next, put some money in the town bank so that your town doesn't go bankrupt! Type `/t deposit <amount>` - we recommend around £7,500-£10,000 to get started.
 
-This is important because your town will need to pay daily upkeep based on the amount of land you have claimed, it currently is £12.50 per townblock per day. You can view your town size and upkeep at any time on `/town`.
+Your town pays upkeep every day, which is £12.50 for each townblock you've claimed, with a minimum of £375. Type `/town` to see your town's size and upkeep, or `/towny time` to see when it's next due.
 
-Daily Upkeep is taken at a certain time daily, you can do `/towny time` to see a countdown. Money in the town bank is also used for buying claim blocks and claiming chunks.
+The town bank also pays for claiming land and buying bonus townblocks.
 
 #### **Step 3: Claiming land**
 
-Land is done on a chunk basis, to see the chunk visualiser, press F3+G (or CMD+F3+G on Mac). Claimed chunks are known within Towny as townblocks. You can claim as many townblocks as your "Town Size: 1/X" shows in `/t`. You will already have 1 claimed as that is the town's homeblock.
+Land is claimed in chunks, which Towny calls townblocks. Press F3+G (or Fn+F3+G on Mac) to see chunk borders. You already have one townblock, called your homeblock.
 
-To claim, stand in a chunk next to the one you've just claimed (your home block). You have to claim chunks that are already directly connected to your town unless you're making an outpost (a town claim away from your main town area, as explained in Step 4).
+To claim more, stand in a chunk next to your town and type `/t claim`. Each one costs £350. Chunks have to be connected to your town, unless you're making an outpost (see Step 4).
 
-Simply type `/t claim` in the chunk you're in to claim it (this will cost £350 to do each time), and repeat this as many times as you like.
-
-If you are unable to claim any more and you have enough money in the town bank, you might have reached your Town Size limit. This can be increased by joining a nation, or by buying bonus plots with `/t buy bonus <amount>` - these cost £500 to purchase, and then £350 to claim.
+"Town Size: 1/X" in `/t` shows how many townblocks you can claim. You can increase this limit by joining a nation, or by buying bonus townblocks with `/t buy bonus <amount>`. These cost £500 each, plus the usual £350 to claim.
 
 #### **Step 4: Outposts**
 
-If you want to claim an area that isn't directly connected to your town, you'll need to make an outpost, which costs £50,000. Stand in the chunk you'd like the outpost plot to be in (the area you'll teleport to), and type `/t claim outpost`. Once you've claimed the outpost chunk, you can continue claiming around it with `/t claim`!
+To claim land that isn't connected to your town, you'll need to make an outpost, which costs £50,000. Stand where you'd like to arrive when teleporting to it, and type `/t claim outpost`. You can then claim the chunks around it with `/t claim` as usual.
 
 #### **Step 5: Taxes**
 
-You may want to charge your residents tax to help you pay for your town's upkeep and claiming. There are two options you can choose for setting tax of a town.
+You can tax your residents to help pay for your town. There are two ways to do this:
 
-The first is a daily fixed fee (the most common), which is the same for everyone in the town every 24 hours - you can set this with `/t set taxes <amount>`.
+* **Fixed amount** (the most common) - everyone pays the same each day. Set it with `/t set taxes <amount>`.
+* **Percentage** - everyone pays a percentage of their balance, up to 10% or £10,000 (whichever is lower). Turn this on with `/t toggle taxpercent`, but be aware that it may put people off joining.
 
-The second option is a percentage of each resident's balance, with the maximum being 10% of the balance or £10,000 (whichever is lower). You can toggle this using `/t toggle taxpercent`, but be warned that this may discourage people from joining your town.
+Taxes are taken at the same time as upkeep. Town staff and VIPs aren't taxed.
 
-Taxes are taken at the same time as daily upkeep, and residents that cannot afford the tax (cash) will be automatically kicked from the town. Town staff and VIP residents are not taxed.
+{% hint style="warning" %}
+Residents who can't afford the tax are automatically kicked from the town.
+{% endhint %}

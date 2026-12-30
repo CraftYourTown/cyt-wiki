@@ -1,0 +1,21 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  play/content/mines: play/skyblock/mines.md
+  play/content/minions: play/skyblock/minions.md
+  play/content/bank: play/towny/features/bank.md
+  play/content/jobs: play/towny/features/jobs.md
+  play/content/magic-scrolls: play/towny/features/magic-scrolls.md
+  play/content/miscellaneous: play/towny/features/miscellaneous.md
+  play/content/mob-caps: play/towny/features/mob-caps.md
+  play/content/player-warps: play/towny/features/player-warps.md
+  play/content/quests: play/towny/features/quests.md
+  play/content/ranks: play/towny/features/ranks.md
+  play/content/relics: play/towny/features/relics.md
+  play/content/spawners: play/towny/features/spawners.md
+  play/content/towers: play/towny/features/towers.md
+  play/content/wizard: play/towny/features/wizard.md

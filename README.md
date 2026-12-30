@@ -42,3 +42,17 @@ Anyone can suggest or make changes to this Wiki by creating a pull request/issue
 🌠 **Store:** [https://store.craftyourtown.com/](https://store.craftyourtown.com/)\
 🌎 **Live Map:** [https://map.craftyourtown.com/](https://map.craftyourtown.com/)
 {% endhint %}
+
+## Where would you like to start?
+
+{% content-ref url="play/towny/README.md" %}
+[README.md](play/towny/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="play/skyblock/README.md" %}
+[README.md](play/skyblock/README.md)
+{% endcontent-ref %}
+
+{% content-ref url="play/content/README.md" %}
+[README.md](play/content/README.md)
+{% endcontent-ref %}

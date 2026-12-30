@@ -1,6 +1,10 @@
 # Item Worth
 
 {% hint style="info" %}
+This feature is available on both our **Towny** and **Skyblock** servers
+{% endhint %}
+
+{% hint style="info" %}
 In-Game Command: **/iworth**
 {% endhint %}
 

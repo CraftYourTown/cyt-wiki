@@ -1,45 +1,46 @@
 # Marriage
 
 {% hint style="info" %}
-This feature is exclusive to our **Towny** server
+This feature is available on both our **Towny** and **Skyblock** servers
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (15).png" alt=""><figcaption><p>/warp Church</p></figcaption></figure>
 
 ## What is marriage?
 
-Marriage is a purely ceremonial in-game event triggered by players in our church or in their own building.
+Two players can get married in a ceremony at our church, or in a building of their own. Married players also get a few perks!
 
 ### How do you get married?
 
-To get married, you need two players and a Priest (all must be within 20 blocks of each other). The priest should then run `/marry <player1> <player2>` and then needs to select the positions where player1 and player2 will stand by typing `/marry init pos1` and `/marry init pos2`. The Priest will then be instructed to repeat a short script and the players to marry will have to say 'I do' or 'I do not' when prompted.
+You'll need a Priest, who must be within 20 blocks of you both.
+
+1. The Priest types `/marry <player1> <player2>`
+2. The Priest sets where each player will stand by typing `/marry init pos1` and `/marry init pos2`
+3. The Priest reads out a short script
+4. Each player says 'I do' or 'I do not' when prompted
 
 ### How do you become a Priest?
 
-To become a Priest, you need to be an Obsidian (Towny) or Dolphin (SMP) rank member. You can then head to `/warp church` and speak to the Priest on the left to be sworn in.
+You need to have the Obsidian (Towny) or Dragon (Skyblock) rank. Head to `/warp church` and speak to the Priest on the left to be sworn in.
 
 ## Perks & Commands
 
 ### Priest Commands
 
-`/marry <player1> <player2>` - Initiate a marriage
+* `/marry <player1> <player2>` - Start a marriage
+* `/marry init pos1` - Set where player1 stands
+* `/marry init pos2` - Set where player2 stands
 
-`/marry init pos1` - Sets the position for player1 to stand during a marriage
+### Married Player Commands
 
-`/marry init pos2` - Sets the position for player2 to stand during a marriage
+* `/marry vault` - Open your shared vault
+* `/marry tp` - Teleport to your spouse, without them needing to accept
+* `/marry gift` - Give your spouse the item in your hand
+* `/marry carry` - Carry your spouse (you must be within 10 blocks of each other)
+* `/marry drop` - Put your spouse down
+* `/marry divorce` - Divorce your spouse
 
-### Married Player Commands & Perks
+### Married Player Perks
 
-`/marry vault` - Opens shared player vault
-
-`/marry divorce` - Divorce your spouse
-
-`/marry tp` - Teleport to your spouse (no confirmations needed)
-
-`/marry gift` - Gift the item in your hand to your spouse
-
-`/marry carry` - Carry your spouse on top of you
-
-Kissing - Sneak and right-click your spouse to kiss
-
-Regeneration I when within a 10 block radius of each other
+* Sneak and right-click your spouse to kiss them
+* You both get Regeneration I when you're within 10 blocks of each other

@@ -4,34 +4,22 @@
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-We've had a few questions on what the plot types mean, so this is here to clean that up!
+Plot types change what a plot can be used for. To set one, stand in the plot and type **/plot set \<type>**, using one of the types below.
 
-To set a plot to a type, you can do **/plot set \<type name>**. The **\<type name>** options are listed below.
-
-**Arena** - PVP is on all the time in arena plots as well as friendly-fire damage. Town health regen is also disabled in arena plots.
-
-**Bank** - A plot designed for **/t deposit** & **/t withdraw** commands. Not required on CYT as we don't force the use of these plots for these commands.
-
-**Embassy** - Allows outsiders from other towns to claim a plot in your town.
-
-**Farm** - Allows players to kill animals, break and place crops, leaves and bee hives.
-
-**Inn** - An Inn plot allows anyone to use a bed to set their **/res spawn** and spawn on death. The Inn plot will still deny a player who is in a nation declared as an enemy by your nation.
-
-**Jail** - Mayors and police can jail and unjail residents by typing **/town toggle jail \<player>**. Jailed residents will be sent to a jail plot if one exists.
-
-**Outpost** - A town claim away from your main town area.
-
-**Shop** - Allows the use of Chest Shops to be built on these.
-
-**Wilds** - Designates a semi-protected wilderness plot, where trees, flowers, mushrooms etc. can be broken but all other blocks cannot.
+* **Arena** - PvP and friendly fire are always on, and town health regeneration is off.
+* **Bank** - Made for **/t deposit** and **/t withdraw**. You don't need one on CYT, as these commands work anywhere.
+* **Embassy** - Players from other towns can claim the plot.
+* **Farm** - Players can kill animals, and break and place crops, leaves and bee hives.
+* **Inn** - Anyone can use a bed here to set their **/res spawn** and respawn point, except players from nations that are your enemy.
+* **Jail** - Where jailed residents are sent. Mayors and police can use **/town jail \<player>** and **/town unjail \<player>**.
+* **Outpost** - A claim away from your main town area.
+* **Shop** - Players can build Chest Shops here.
+* **Wilds** - Semi-protected wilderness. Trees, flowers, mushrooms and similar can be broken, but nothing else can.
 
 ### Identifying a Plot
 
-To find out what type a plot is, you first need to know what a plot is. **1 plot = 1 chunk**.
+Each plot is **one chunk**. Press **F3+G** (or **Fn+F3+G** on Mac) to see chunk borders.
 
-You can enable viewing chunk borders by pressing **F3+G** on Windows, and **CMD+F3+G** on Mac. Then you'll need to do **/towny map big** and that'll pop up with a list of plots (chunks) nearby and a key to identifying them.
+Type **/towny map big** to see a map of nearby plots, with a key explaining each symbol. For example, a green $ is a plot for sale in your town, while a white $ is for sale in a different town.
 
-For example, a green $ would indicate a plot for sale in your town that you can buy, whilst a white $ would indicate a plot that's for sale in a different town.
-
-To purchase a plot, simply stand on a plot that is for sale and type **/plot claim**.
+To buy a plot that's for sale, stand in it and type **/plot claim**.

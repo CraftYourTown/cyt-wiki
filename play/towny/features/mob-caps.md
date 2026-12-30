@@ -10,12 +10,12 @@ In-Game Command: **/mobcap**
 
 ### **What are Mob Caps?**
 
-Mob Caps are limits on mobs in an area that we don't allow to be exceeded. Mobs that are name-tagged are exempt from the cap.
+Mob Caps limit how many mobs can be in one area, which keeps the server running smoothly for everyone. Name-tagged mobs don't count.
 
-We have Mob Caps to prevent TPS drops, so that our server can remain fair and playable for all. Mobs are capped in groups, not per mob. Below you can see each **group of mobs**, and how many each group is capped to:
+Mobs are capped in groups, not by type. For example, 10 cows and 10 sheep would reach the Group A cap of 20.
 
 {% hint style="warning" %}
-Mob Caps are not per-chunk, in the X/Z direction (like a circle), but a **16 block radius**; this is the same size as a chunk, but the borders may differ.
+Mob Caps aren't based on chunks. They count mobs within **16 blocks** of each other in any direction, so splitting them across a chunk border won't help.
 {% endhint %}
 
 ### **Group A**

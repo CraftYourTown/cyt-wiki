@@ -4,32 +4,29 @@
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-Magic Scrolls are consumable items that permanently enchant your gear with powerful stat bonuses. Right-click a scroll onto any compatible piece of equipment to apply it. Each attribute has a cap - once reached, no further scrolls of that type can be applied to that item.
+Magic Scrolls are single-use items that permanently add stat bonuses to your gear. Each item has a limit for every type of scroll - once it's reached, you can't apply any more of that type to it.
 
 ## How It Works
 
-1. Hold the item you want to enchant in a slot
+1. Open your inventory
 2. Pick up the scroll with your cursor
-3. Right-click the scroll onto the item
-4. The attribute is applied instantly and permanently
+3. Right-click the item you want to apply it to
+
+The bonus is applied instantly and permanently.
 
 ## How To Obtain
 
-Attribute scrolls are obtainable through [Tower](towers.md) Crates.
+You can get scrolls from [Tower](towers.md) Crates.
 
 {% hint style="warning" %}
-Scrolls cannot be applied inside chest or anvil inventories. Use your player inventory.
-{% endhint %}
-
-{% hint style="info" %}
-Each attribute has a per-item limit. Once an item reaches its limit for a given attribute, that scroll type can no longer be applied to it.
+Scrolls can't be applied while you have a chest or anvil open. Use your own inventory instead.
 {% endhint %}
 
 ## Armour Scrolls
 
 These scrolls can only be applied to armour pieces: **Helmet, Chestplate, Leggings, Boots.**
 
-### 💎 Armor Toughness
+### 💎 Armour Toughness
 
 Reduces the impact of high-damage hits.
 
@@ -135,17 +132,13 @@ Increases your base walking speed.
 
 | Property          |           Value |
 | ----------------- | --------------: |
-| Amount per scroll |             +1% |
-| Limit per item    |             +5% |
+| Amount per scroll |            +10% |
+| Limit per item    |            +50% |
 | Applies to        | Leggings, Boots |
-
-{% hint style="info" %}
-The base player movement speed is 0.1. Each scroll adds 0.01, for a maximum bonus of 0.05 — a 50% speed increase at cap.
-{% endhint %}
 
 ### 🤫 Sneaking Speed
 
-Increases your speed while sneaking.
+Increases your speed while sneaking. You normally sneak at 30% of your walking speed, and an item at its limit raises this to 33%.
 
 | Property          |           Value |
 | ----------------- | --------------: |
@@ -213,17 +206,17 @@ Increases mining speed for the correct tool type.
 
 ### 🪨 Block Break Speed
 
-Increases the overall speed at which blocks are broken.
+Increases how quickly you break any block.
 
 | Property          |                         Value |
 | ----------------- | ----------------------------: |
-| Amount per scroll |                          +10% |
-| Limit per item    |                          +50% |
+| Amount per scroll |                          +50% |
+| Limit per item    |                         +500% |
 | Applies to        | Pickaxes, Shovels, Axes, Hoes |
 
 ### 🌊 Submerged Mining Speed
 
-Reduces the penalty for mining underwater.
+Increases your mining speed underwater. You normally mine at 20% speed, and an item at its limit raises this to 70%.
 
 | Property          |                         Value |
 | ----------------- | ----------------------------: |
@@ -255,7 +248,7 @@ Increases your luck stat, improving loot table rolls such as fishing and chest l
 
 ### 🔭 Block Reach
 
-Increases the distance at which you can interact with blocks.
+Lets you interact with blocks from further away.
 
 | Property          |                                                    Value |
 | ----------------- | -------------------------------------------------------: |
@@ -265,7 +258,7 @@ Increases the distance at which you can interact with blocks.
 
 ### 🤺 Entity Reach
 
-Increases the distance at which you can interact with and attack entities.
+Lets you attack and interact with mobs and players from further away.
 
 | Property          |                                                    Value |
 | ----------------- | -------------------------------------------------------: |
@@ -277,8 +270,7 @@ Increases the distance at which you can interact with and attack entities.
 
 | Scroll               |   Amount |     Limit | Applies To              |
 | -------------------- | -------: | --------: | ----------------------- |
-| Armor                |       +1 |        +3 | Armour                  |
-| Armor Toughness      |     +0.5 |        +2 | Armour                  |
+| Armour Toughness     |       +1 |        +4 | Armour                  |
 | Knockback Resistance |     +10% |      +50% | Armour                  |
 | Explosion Resistance |     +10% |      +50% | Armour                  |
 | Max Health           | +1 Heart | +5 Hearts | Armour                  |
@@ -287,14 +279,14 @@ Increases the distance at which you can interact with and attack entities.
 | Attack Speed         |     +0.2 |        +1 | Weapons & Tools         |
 | Attack Knockback     |     +0.5 |        +2 | Weapons & Tools         |
 | Sweeping Damage      |     +10% |      +50% | Swords                  |
-| Movement Speed       |      +1% |       +5% | Leggings, Boots         |
+| Movement Speed       |     +10% |      +50% | Leggings, Boots         |
 | Sneaking Speed       |      +1% |       +3% | Leggings, Boots         |
 | Jump Strength        |     +0.1 |      +0.5 | Leggings, Boots         |
 | Step Height          |     +0.2 |        +1 | Leggings, Boots         |
 | Safe Fall Distance   | +1 Block | +5 Blocks | Leggings, Boots         |
 | Fall Damage          |     -10% |      -50% | Leggings, Boots         |
 | Mining Efficiency    |       +1 |        +5 | Tools                   |
-| Block Break Speed    |     +10% |      +50% | Tools                   |
+| Block Break Speed    |     +50% |     +500% | Tools                   |
 | Submerged Mining     |     +10% |      +50% | Tools                   |
 | Oxygen Bonus         |       +1 |        +4 | Helmet                  |
 | Luck                 |       +1 |        +5 | Armour, Weapons & Tools |

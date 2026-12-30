@@ -4,7 +4,7 @@
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-If you're new to the server or just looking for a change, there are a few options you have to find a town to join.
+New to the server, or just looking for a change? Here are a few ways to find a town to join.
 
 ### Option 1: Town RTP
 
@@ -16,38 +16,35 @@ If you're new to the server or just looking for a change, there are a few option
 /town rtp -autojoin - auto join the town while you teleport to it.
 ```
 
-**This option will teleport you to a town that fits the following criteria:**
+**You'll be teleported to a town where:**
 
 * You are not an outlaw of the town
 * The town is public
 * The town is open to join
-* The town has a plot free for you to claim (as that's where it will teleport you)
+* There's a free plot for you to claim (this is where you'll arrive)
 
 {% hint style="info" %}
-**For town mayors:** Should you meet the above criteria, you'll automatically be added to the random teleport pool
+**For town mayors:** If your town meets these criteria, it's automatically added to the random teleport pool
 {% endhint %}
 
-You can then type `/town join <town name>` followed by `/plot claim` to claim the plot you were teleported on to if you like the look of the town.
+If you like the look of the town, type `/town join <town name>`, then `/plot claim` to claim the plot you're standing on.
 
 ### Option 2: Look through open towns manually
 
 **Command:** `/opentowns`
 
-If you don't fancy the random selector, you can always opt to look at towns yourself, after all nobody knows what you want better than you.
-
-Type `/opentowns` to view a list of all of the server's available open towns.\
-You can then do `/town spawn <town>` for each of them to check them out.
+Prefer to choose for yourself? Type `/opentowns` to see every open town, then `/town spawn <town>` to visit one.
 
 ### Option 3: Check the Discord Server
 
 **Command:** `/discord`
 
-A lot of towns are advertised in our Discord as a way to attract new members - check out our #towny-recruiting channel for any you like the look of.
+Lots of towns look for new members in the #towny-recruiting channel on our Discord.
 
 {% hint style="info" %}
-The towns shown here do not have to be open so you may not be able to teleport or view them immediately. Messaging the OP may be required.
+These towns might not be open to everyone, so you may need to message the person who posted before you can visit or join.
 {% endhint %}
 
 ### Option 4: Ask in the Server Chat
 
-If all else fails or you prefer this method, go ahead - we won't judge.
+If you'd rather speak to someone first, just ask in chat!

@@ -4,69 +4,77 @@
 This feature is exclusive to our **Towny** server
 {% endhint %}
 
-## **Players with no town: (Nomad)**
+Each rank gives you access to more commands. Mayors can set ranks with `/town rank add <name> <rank>`.
 
-/towny map\
-/towny prices\
-/towny time\
-/towny universe\
-/town online\
-/town here\
-/town new\
-/town join\
-/plot perm\
-/town list\
-/nation list\
-/resident\
-/town spawn (public towns)\
-/g (chat)
+## Nomad (no town)
 
-## **Default Town Member:**
+* `/towny map`
+* `/towny prices`
+* `/towny time`
+* `/towny universe`
+* `/town online`
+* `/town here`
+* `/town new`
+* `/town join`
+* `/plot perm`
+* `/town list`
+* `/nation list`
+* `/resident`
+* `/town spawn` (public towns)
+* `/g` (chat)
 
-All "players with no town" permissions plus:\
-/resident (all features)\
-/plot claim\
-/plot unclaim\
-/plot forsale\
-/plot notforsale\
-/plot toggle (all features)\
-/plot set perm\
-/plot set reset\
-/town leave\
-/town deposit\
-/town spawn\
-/tc (chat)
+## Default Town Member
 
-## **VIP**
+All "Nomad" permissions plus:
 
-All "Default Town Member" permissions plus:\
-Tax-exempt
+* `/resident` (all features)
+* `/plot claim`
+* `/plot unclaim`
+* `/plot forsale`
+* `/plot notforsale`
+* `/plot toggle` (all features)
+* `/plot set perm`
+* `/plot set reset`
+* `/town leave`
+* `/town deposit`
+* `/town spawn`
+* `/tc` (chat)
 
-## **Builder:**
+## VIP
 
-All "VIP" permissions plus:\
-Ability to build around the town
+All "Default Town Member" permissions plus:
 
-## **Assistant:**
+* Doesn't pay town taxes
 
-All "VIP" permissions plus:\
-/town claim\
-/town invite\
-/plot (all features)\
-/town toggle public\
-/town vault
+## Builder
 
-## **Co-Mayor:**
+All "VIP" permissions plus:
 
-All "Assistant" permissions plus:\
-/town (all features)\
-/towny top\
-All abilities in claimed areas (overriding resident switch, build etc. settings)
+* Can build around the town
 
-## **Mayor:**
+## Assistant
 
-All "Co-Mayor" permissions plus:\
-/t set mayor\
-/n leave\
-/t set homeblock\
-/t invite accept \<n>
+All "VIP" permissions plus:
+
+* `/town claim`
+* `/town invite`
+* `/plot` (all features)
+* `/town toggle public`
+* `/town vault`
+
+## Co-Mayor
+
+All "Assistant" permissions plus:
+
+* `/town` (all features)
+* `/towny top`
+* Can do anything in claimed areas, regardless of plot permissions
+
+## Mayor
+
+All "Co-Mayor" permissions plus:
+
+* `/t set mayor`
+* `/n leave`
+* `/t set homeblock`
+* `/t invite accept <n>`

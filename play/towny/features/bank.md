@@ -10,19 +10,19 @@ In-Game Command: **/warp bank** or **/bank**
 
 ### **What is the Bank?**
 
-A bank is a place for you to store cash separate from Town/Nation banks and unique to your account. Nobody else can access it.
+The Bank is a safe place to store your cash and earn interest on it. It's personal to your account and separate from Town and Nation banks, so nobody else can access it.
 
 ### **How do I view my Bank balance?**
 
-Your bank balance is shown on your scoreboard and by hovering over **Bank Info** in the Bank GUI
+Your bank balance is shown on your scoreboard and by hovering over **Bank Info** in the Bank menu.
 
-### **Is there any minimum deposit/withdrawal amount?**
+### **Is there a minimum deposit or withdrawal?**
 
-There are no minimums.
+No, you can deposit or withdraw any amount.
 
 ### **Can you upgrade your bank limits?**
 
-**Yes!** If you hover over **Upgrade Bank** in the GUI you'll see the upgrade. You can then click to upgrade - the money for it needs to be in your bank, not your cash.
+**Yes!** Hover over **Upgrade Bank** in the menu to see the next tier, then click to upgrade. The money needs to be in your bank, not your cash balance.
 
 {% tabs %}
 {% tab title="Bank Tiers & Interest" %}
@@ -30,6 +30,6 @@ There are no minimums.
 {% endtab %}
 {% endtabs %}
 
-### Bank GUI
+### Bank menu
 
-<figure><img src="../../.gitbook/assets/Bank_Reference.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Bank_Reference.png" alt=""><figcaption></figcaption></figure>

@@ -1,6 +1,10 @@
 # Auction House
 
 {% hint style="info" %}
+This feature is available on both our **Towny** and **Skyblock** servers
+{% endhint %}
+
+{% hint style="info" %}
 In-Game Command: **/ah**
 {% endhint %}
 
@@ -10,20 +14,24 @@ Not sure what to charge? Type **/iworth hand** while holding an item, or see [It
 
 ### **What is the Auction House?**
 
-The Auction House is the best place to sell items that you may not want to make an entire shop or Player Warp for - to access it, simply type **/ah** in-game to see a list of all current listings. You can sell in-game items for either Cash or CYT Coins, simply add either **cash** or **coins** on the end of the command when you sell an item.
+The Auction House is the best place to sell items that you don't want to make a whole shop for. Type **/ah** to see everything that's for sale.
 
 {% hint style="warning" %}
-If you want to sell something on the Auction House, you will have to pay **£100** to put the item on there, as well as a **15% tax** on the item once it is sold (the same as chest shops)
+It costs **£100** to list an item, and there's a **15% tax** when it sells (the same as Chest Shops).
 {% endhint %}
 
-### **How does it work?**
+### **How do I sell something?**
 
-Simply hold what you're trying to sell, and type **/ah sell \<price> \[currency]**; a confirmation will appear in chat letting you know about the £100 fee, and you'll have to type the command again to confirm you're happy to spend that cost. Auctions stay on **/ah** for 48h until going into the **"Expired Auctions"** section
+1. Hold the item you want to sell
+2. Type **/ah sell \<price> \[currency]**, using **cash** or **coins** (CYT Coins) as the currency
+3. Type the command again to confirm the £100 fee
+
+Your item will be listed for 48 hours. If it doesn't sell, it'll move to **"Expired Auctions"**.
 
 ### **Can I collect my expired items?**
 
-Yes! Type **/ah** in-game, and click on the beacon labelled **"My Auctions"**. Afterwards, click on the enchanted clock labelled **"Expired Auctions"** and all your expired items will be there - click them with a free inventory slot to retrieve them!
+Yes! Type **/ah**, click the **"My Auctions"** beacon, then the **"Expired Auctions"** enchanted clock. Click an item to get it back - you'll need a free inventory slot.
 
 ### **How do I get more slots?**
 
-Slots are obtained from purchasing donator ranks (click [**here**](https://store.craftyourtown.com/) to visit the store, or use **/store** in-game) or ranking up in-game using **/ranks**.
+You can get more slots by ranking up through **/ranks**, or by buying a rank from our [store](https://store.craftyourtown.com/) (or type **/store**).

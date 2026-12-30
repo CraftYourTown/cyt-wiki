@@ -1,16 +1,20 @@
 # Fishing
 
 {% hint style="info" %}
-In-Game Command: **/fish menu** or **Shift-Right-Click** with a fishing rod in your hand.
+This feature is available on both our **Towny** and **Skyblock** servers
 {% endhint %}
 
-### **What is PyroFishing?**
+{% hint style="info" %}
+In-Game Command: **/fish menu**, or crouch and right-click with a fishing rod in your hand
+{% endhint %}
 
-PyroFishing is a custom plugin that revamps Minecraft fishing. It adds new fish, custom fishing enchantments called **Augments**, a unique fishing-specific currency called **Entropy**, and custom mobs like **Crabs**.
+### **What's different about fishing?**
+
+Our fishing is powered by PyroFishing. It adds new fish, fishing rod enchantments called **Augments**, a fishing currency called **Entropy**, and new mobs such as **Crabs**.
 
 ### What are the new fish?
 
-Currently, there are 162 custom fish divided into 6 tiers of rarity.
+There are 162 custom fish, split into 6 tiers of rarity:
 
 * **Bronze**
 * **Silver**
@@ -19,37 +23,44 @@ Currently, there are 162 custom fish divided into 6 tiers of rarity.
 * **Platinum**
 * **Mythical**
 
-All fish are currently available to be caught in all biomes and require no bait. To see a complete list of fish, their rarities, required baits, and what biomes they are located in, use **/fish codex**.
+You can currently catch every fish in any biome, without bait. Type **/fish codex** to see them all.
 
 ### What is Entropy?
 
-Entropy is a currency used for Fishing. Entropy can be used to buy upgrades and augments.
+Entropy is a fishing currency that you can spend on upgrades and augments. You can get it by:
 
-You can obtain Entropy by catching custom fish, gutting fish in the Gutting Station (**/fish gut**), completing Deliveries (**/fish deliveries**), using Entropy Crystals (items that store Entropy) or as a reward from various places such as the Crates here on CYT!
+* Catching custom fish
+* Gutting fish in the Gutting Station (**/fish gut**)
+* Completing deliveries (**/fish deliveries**)
+* Using Entropy Crystals, which are items that store Entropy
+* Winning it as a reward, such as from crates
 
 ### What are the Augments?
 
-As explained above, Augments are Custom Enchantments specific to fishing rods.
+Augments are special enchantments for fishing rods. There are 12 that you can craft, plus the limited-time Snow Globe, and you can have all of them on one rod.
 
 {% hint style="info" %}
-In-Game Command: **/fish augment** and **/fish augments**
+In-Game Commands: **/fish augments** to view them, and **/fish augment** to apply them
 {% endhint %}
 
-There are two ways you can obtain augments:
+There are two ways to get them:
 
-Firstly, you can uncover a Mystery Augment, an item obtained as a prize from Daily Rewards, Crates, Envoys, and many more places. A Mystery Augment will turn into any of the 12 augments available!
-
-Secondly, you can create augments by throwing the required ingredients for a given augment into a full cauldron and hitting it with a fishing rod. The items will combine and the augment will have been crafted.
+* **Mystery Augments** - these turn into a random one of the 12 augments. You can win them from Daily Rewards, Crates, Envoys and more.
+* **Crafting** - throw the ingredients into a full cauldron, then hit it with a fishing rod.
 
 {% hint style="warning" %}
-Be sure that you have the required fishing level (**/fish stats**), entropy (**/fish stats**), and the exact ingredients when making your augment!
+Before crafting, make sure you have the exact ingredients, and check that you have the required fishing level and Entropy with **/fish stats**.
 {% endhint %}
 
-To apply an augment to your fishing rod, use the command **/fish augment**, place your fishing rod in the left slot (this can be done by shift-clicking the rod in your inventory), and the augment you wish to put onto the rod next to it. Then click the green panel to the right, which will confirm the combination and give you back your fishing rod with the newly added augment!
+To apply an augment:
+
+1. Type **/fish augment**
+2. Put your fishing rod in the left slot, and the augment in the slot next to it
+3. Click the green panel on the right to confirm
 
 <figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-There are 12 different Augments available to be crafted and all can be applied to your fishing rod at once, to view these augments in-game, use the command **/fish augments**. They're also listed here:
+### Augment list
 
 <details>
 
@@ -128,7 +139,7 @@ Saturate gives you a random chance to refill your hunger when catching a fish. T
 
 **Description**
 
-Sage gives you more fishing XP towards the plugin whenever you catch a fish. The higher the augment level, the more XP you will get from catching custom fish!
+Sage gives you more fishing XP, which counts towards your fishing level, whenever you catch a custom fish. The higher the augment level, the more XP you will get.
 
 **Requirements**
 
@@ -172,7 +183,7 @@ Biome Disruption gives you a chance to catch random fish from other biomes when 
 * 12x Dolphin Tail (obtained by killing dolphins)
 * 20x Crab Scale (obtained by killing crabs)
 
-This augment is currently unavailable as all fish are available to catch in all biomes.
+This augment is currently unavailable, as you can already catch every fish in any biome.
 
 </details>
 
@@ -281,7 +292,7 @@ Perception gives you more entropy from catching custom fish. The higher the leve
 
 **Description**
 
-Trophy gives you a higher chance to profit from the fish scales. The higher the augment level, the greater the chance to make money will be.
+Trophy gives you a higher chance to make money from fish scales. The higher the augment level, the greater the chance.
 
 **Requirements**
 
@@ -331,7 +342,7 @@ Solar Rage gives you more money when selling fish in the fish shop. The higher t
 
 **Description**
 
-Master Fisherman gives you a higher chance to catch higher-tier fish. This augment is more like a prestigious token than anything. Only for the best and most dedicated fishermen!
+Master Fisherman gives you a higher chance to catch higher-tier fish. It's a prestigious augment for only the most dedicated fishers!
 
 **Requirements**
 
@@ -368,26 +379,29 @@ Snow Globe will randomly create a Snow Ring that gives bonus entropy and XP when
 **Acquisition**
 
 * Snow Globe is a limited-time augment obtained through the yearly Crabmas Event, which usually takes place in December.
-* Players would have to fish in a variety of different vanilla biomes and catch approximately 30 fish to discover whether Crabmas was to be found in that biome.
-* Players who fished in the biome with Crabmas could spawn a Crabmas Minion.
-* Crabmas Minions could drop Crabmas Orbs, a total of 5 could be consumed to spawn the Crabmas Boss, which had a low chance of dropping 1 Snowglobe Augment to whoever killed the boss.
+* During the event, Crabmas is hidden in a vanilla biome. You'll need to catch around 30 fish in a biome to find out if it's there.
+* Fishing in the right biome can spawn Crabmas Minions, which can drop Crabmas Orbs.
+* Use 5 Crabmas Orbs to spawn the Crabmas Boss, which has a low chance of dropping a Snow Globe for whoever kills it.
 
 </details>
 
-### **What happens in Fishing Tournaments?**
+### **What are Fishing Tournaments?**
 
-Typing **/ft info** in-game brings up information on the currently active tournament with an explanation of the tournament, how much time remains, and who is in 1st, 2nd, and 3rd place. When a fishing tournament is not running, you can find out when the next event is by typing **/ft time**.
+Fishing Tournaments are timed competitions with prizes for the top 3 players.
+
+* **/ft info** - See the current tournament's rules, time remaining and top 3
+* **/ft time** - See when the next tournament starts
 
 ### **What are the Tournament types?**
 
-The tournament types are:
+To win each type, you need to:
 
-* **Longest Length** - The player who gets the longest fish caught by the end of the tournament wins.
-* **Shortest Length** - The player who gets the shortest fish caught by the end of the tournament wins.
-* **Most Catch** - The player with the most fish caught by the end of the tournament wins.
-* **Base Entropy Earned** - The player who gets the most entropy from the initial catch of fish over the period of the tournament wins.
-* **Most Crabs Killed** - The player with the most crabs killed by the end of the tournament wins.
-* **Most Biomes Fished** - The player with the most biomes fished in by the end of the tournament wins. Only vanilla Minecraft biomes will count toward this competition.
+* **Longest Length** - Catch the longest fish
+* **Shortest Length** - Catch the shortest fish
+* **Most Catch** - Catch the most fish
+* **Base Entropy Earned** - Earn the most Entropy from catching fish (gutting doesn't count)
+* **Most Crabs Killed** - Kill the most crabs
+* **Most Biomes Fished** - Fish in the most biomes (only vanilla Minecraft biomes count)
 
 ### **Prizes**
 
