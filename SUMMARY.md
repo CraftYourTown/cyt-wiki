@@ -54,6 +54,7 @@
   * [Chat Auctions](play/content/auction-house-1.md)
   * [Chest Shops](play/content/chest-shops.md)
   * [Item Worth](play/content/item-worth.md)
+  * [Minigames](play/content/minigames.md)
   * [Fishing](play/content/fishing.md)
   * [mcMMO](play/content/mcmmo.md)
   * [Marriage](play/content/marriage.md)

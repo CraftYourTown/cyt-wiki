@@ -1,6 +1,6 @@
 ---
 description: >-
-  Features you'll find on both our Towny and Skyblock Minecraft servers, including shops, crates, fishing, mcMMO and skins.
+  Features you'll find on both our Towny and Skyblock Minecraft servers, including shops, crates, minigames, fishing, mcMMO and skins.
 ---
 
 # 🎮 Shared Features
@@ -37,6 +37,10 @@ Looking for something that's only on one server? Take a look at [Towny Features]
 
 {% content-ref url="item-worth.md" %}
 [item-worth.md](item-worth.md)
+{% endcontent-ref %}
+
+{% content-ref url="minigames.md" %}
+[minigames.md](minigames.md)
 {% endcontent-ref %}
 
 {% content-ref url="fishing.md" %}

@@ -15,7 +15,7 @@ In-Game Commands: **/warp Towers** & **/tower**
 
 ### What are the Towers?
 
-The Angel, Demon and Sculk Towers are three PvE (Player versus Environment) mini-games where you fight through waves of mobs and bosses.
+The Angel, Demon and Sculk Towers are three PvE (Player versus Environment) challenges where you fight through waves of mobs and bosses.
 
 Each tower has **5** levels, and you need to kill a level's boss to reach the next one. Every level is harder than the last, with more mobs that have more health, damage and knockback resistance.
 

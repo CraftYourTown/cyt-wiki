@@ -1,6 +1,6 @@
 ---
 description: >-
-  Envoys, weekly tournaments, Lucky Blocks and minigames on the CraftYourTown Towny server, and how to join in.
+  Weekly tournaments, Lucky Blocks and minigames on the CraftYourTown Towny server, and how to join in.
 ---
 
 # Towny Events
@@ -10,12 +10,6 @@ This page is for our **Towny** server
 {% endhint %}
 
 There's plenty going on between building your town. Here's what you can take part in.
-
-### Envoys
-
-Envoys are races to find crates full of rewards. When one starts, crates appear around the envoy area. Click a crate to open it before someone else does!
-
-Type `/envoy` to see when the next one starts, or how many crates are left in the current one. There's a short wait between opening crates, so everyone gets a chance.
 
 ### Weekly Tournaments
 
@@ -40,9 +34,6 @@ There are different tiers, and rarer ones such as **Legendary** give better rewa
 
 ### Minigames
 
-Minigames, such as **TNT Tag**, run throughout the day.
+Minigames, such as **TNT Tag**, **Spleef** and **Quake**, run around every 30 minutes, with rewards for everyone who takes part. Type `/join` when one is announced.
 
-* **/join** - Join the current minigame
-* **/spectate** - Watch it instead
-* **/leave** - Leave the minigame
-* **/minigames queue** - See what's coming up
+See [Minigames](../../content/minigames.md) for the rewards and how to play each one.

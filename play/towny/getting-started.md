@@ -49,7 +49,7 @@ Type `/ranks` to see your objectives. [Ranking up](features/ranks.md) unlocks mo
 ### Step 6: Explore
 
 * **[Voting & Daily Rewards](../content/voting.md)** - free rewards every day
-* **[Events](features/events.md)** - Envoys, tournaments, lucky blocks and minigames
+* **[Events](features/events.md)** - tournaments, lucky blocks and [minigames](../content/minigames.md)
 * **[Slimefun](features/slimefun.md)** - machines, magic and automation, with no mods needed
 * **[Towers](features/towers.md)** - fight waves of mobs and bosses for loot
 

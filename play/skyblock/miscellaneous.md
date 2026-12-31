@@ -31,4 +31,4 @@ There's free food at `/spawn`, so you don't need to worry about going hungry whi
 
 ### Minigames
 
-Need a break from your island? Type `/join` when a minigame is announced to take part.
+Need a break from your island? Type `/join` when a minigame is announced to take part. Everyone gets a reward! See [Minigames](../content/minigames.md) for how to play each one.

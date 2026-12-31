@@ -50,7 +50,7 @@ In-Game Commands: **/fish augments** to view them, and **/fish augment** to appl
 
 There are two ways to get them:
 
-* **Mystery Augments** - these turn into a random one of the 12 augments. You can win them from Daily Rewards, Crates, Envoys and more.
+* **Mystery Augments** - these turn into a random one of the 12 augments. You can win them from Daily Rewards, Crates and more.
 * **Crafting** - throw the ingredients into a full cauldron, then hit it with a fishing rod.
 
 {% hint style="warning" %}

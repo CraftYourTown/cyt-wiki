@@ -17,7 +17,7 @@ description: >-
 **A:** Entropy is a currency used to craft augments in `/fish augments`. You can get it by catching custom fish and gutting them in `/fish gut`!
 
 **Q: How do I gain XP?**\
-**A:** You can kill mobs, or take part in Envoys, Tasks, Voting, Vote Parties and Piñata Parties. You can also get XP Pouches from crates, or buy them from other players!
+**A:** You can kill mobs, or take part in Tasks, Voting, Vote Parties and Piñata Parties. You can also get XP Pouches from crates, or buy them from other players!
 
 **Q: How do I sell things?**\
 **A:** There are a few ways to sell your items:
@@ -31,7 +31,7 @@ description: >-
 **A:** Hold the item and type `/iworth hand`, or type `/iworth shops` to compare your own shops with the market. See [Item Worth](content/item-worth.md) for more info!
 
 **Q: How can I get Crate Keys?**\
-**A:** It depends on the crate. You can win keys from server activities, such as Envoys, Tournaments and voting. If you’re looking for a Mango or Clover key, take a look at our Store! See [Crates](content/crates.md) for more info.
+**A:** It depends on the crate. You can win keys from server activities, such as Tournaments and voting. If you’re looking for a Mango or Clover key, take a look at our Store! See [Crates](content/crates.md) for more info.
 
 **Q: How do I find the Store?**\
 **A:** Type `/store` in-game, or go to [https://store.craftyourtown.com/](https://store.craftyourtown.com/) to buy coins. See [CYT Coins & Store](content/cyt-coins.md) for more info!
