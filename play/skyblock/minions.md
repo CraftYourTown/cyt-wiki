@@ -60,7 +60,7 @@ Island owners can pick up any minion on their island, including ones placed by o
 
 ### Limits
 
-* There's a limit to how many minions you can place, which you can increase via the `/upgrades` menu.
+* Each island can have a limited number of minions, shared by all of its members. Increase it in the `/upgrades` menu.
 * You can have up to **3 minions per chunk**.
 
 ## Feeding your minions
@@ -153,10 +153,14 @@ It fells one tree at a time, and each tree counts as **one action**, no matter h
 Leave a gap between your trees. If too many trunks touch each other, the Lumberjack thinks they're a build and leaves them alone.
 {% endhint %}
 
-It works with every tree that grows from a sapling. Mangroves, giant mushrooms and huge fungi don't, so it only chops those if they're directly in front of it. It takes 3 to 7 blocks at a time, depending on its level, and doesn't replant them.
+It works with every tree that grows from a sapling, as well as giant mushrooms. Mangroves and huge fungi are only chopped if they're directly in front of it. It takes 3 to 7 blocks at a time, depending on its level, and doesn't replant them.
+
+#### Giant mushrooms
+
+Plant your mushrooms on **mycelium or podzol**, as they can't survive in bright light on other blocks and won't be replanted there. Mushrooms don't grow into giant ones by themselves, so you'll need to use bone meal on them.
 
 {% hint style="warning" %}
-Lumberjacks only look for natural trees, so log builds are left alone as long as they don't touch a tree. They will chop logs and leaves **directly in front of them** though, so don't face one towards your house!
+Lumberjacks only look for natural trees, so log and mushroom builds are left alone as long as they don't touch a tree. They will chop logs, leaves and mushroom blocks **directly in front of them** though, so don't face one towards your house!
 {% endhint %}
 
 ### Farmer
