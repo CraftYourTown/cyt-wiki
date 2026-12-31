@@ -32,7 +32,7 @@ The Tool Shop sells special tools that make life on your island easier. You don'
 | **Portable Enderchest**          | An ender chest you can use anywhere               | 9 Void Fragments + 1 Solar Coin      |
 | **Wind Staff**                   | Launches you in the direction you're looking      | 4 Frost Gems + 3 Shadow Crystals     |
 | **Multi Tool**                   | Changes into the right tool for each block        | 3 Solar Coins + 5 Shadow Crystals    |
-| **Upgradeable Chest** (Tier 1)   | Holds 225 slots of items in a single chest        | 6 Solar Coins + 6 Void Fragments     |
+| [Upgradeable Chest](upgradeable-chests.md) (Tier 1) | Holds 225 slots of items in a single chest        | 6 Solar Coins + 6 Void Fragments     |
 
 ### How do I use them?
 

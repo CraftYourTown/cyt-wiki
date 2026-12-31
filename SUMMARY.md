@@ -42,6 +42,7 @@
   * [Daily Island Quests](play/skyblock/daily-quests.md)
   * [Server Shop](play/skyblock/server-shop.md)
   * [Tool Shop](play/skyblock/tool-shop.md)
+  * [Upgradeable Chests](play/skyblock/upgradeable-chests.md)
   * [Skyblock Minions](play/skyblock/minions.md "Minions")
   * [Skyblock Mines](play/skyblock/mines.md "Mines")
   * [More Skyblock Features](play/skyblock/miscellaneous.md "Miscellaneous")

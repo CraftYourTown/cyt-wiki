@@ -43,7 +43,7 @@ From the menu, you can also pause, rename, turn and upgrade your minion.
 
 ### Linking a chest
 
-* Both normal chests and Advanced Chests work.
+* Both normal chests and [Upgradeable Chests](upgradeable-chests.md) work.
 * The chest needs to be less than **30 blocks** away, and you have 1 minute to click it.
 * Several minions can share the same chest.
 * If the chest is full, new items drop on the ground instead.

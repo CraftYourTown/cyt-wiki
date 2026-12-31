@@ -39,7 +39,7 @@ A Sell Wand sells what's inside a chest without you having to empty it. Hold it 
 
 * Some wands sell for more than the normal price
 * Each wand has a limited number of uses. If nothing in the chest can be sold, you won't lose one
-* They work on Advanced Chests too
+* They work on [Upgradeable Chests](upgradeable-chests.md) too
 * You need to be a member of the island, and allowed to open its chests
 
 ### Can I sell automatically?

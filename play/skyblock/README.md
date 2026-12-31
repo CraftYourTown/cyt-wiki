@@ -37,6 +37,10 @@ New here? Start with **Getting Started**!
 [tool-shop.md](tool-shop.md)
 {% endcontent-ref %}
 
+{% content-ref url="upgradeable-chests.md" %}
+[upgradeable-chests.md](upgradeable-chests.md)
+{% endcontent-ref %}
+
 {% content-ref url="minions.md" %}
 [minions.md](minions.md)
 {% endcontent-ref %}
