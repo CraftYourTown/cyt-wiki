@@ -155,6 +155,14 @@ Leave a gap between your trees. If too many trunks touch each other, the Lumberj
 
 It works with every tree that grows from a sapling, as well as giant mushrooms. Mangroves and huge fungi are only chopped if they're directly in front of it. It takes 3 to 7 blocks at a time, depending on its level, and doesn't replant them.
 
+#### Apples
+
+Lumberjacks collect everything the leaves drop, including sticks, spare saplings and apples. Only **oak** and **dark oak** trees drop apples, at the same rate as in vanilla. On average, that's about one apple for every three oaks, or one for every two dark oaks.
+
+{% hint style="info" %}
+Feeders eat apples! If you want to keep yours, don't link your Feeder to the same chest as your Lumberjack.
+{% endhint %}
+
 #### Giant mushrooms
 
 Plant your mushrooms on **mycelium or podzol**, as they can't survive in bright light on other blocks and won't be replanted there. Mushrooms don't grow into giant ones by themselves, so you'll need to use bone meal on them.
