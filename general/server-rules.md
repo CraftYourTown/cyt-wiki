@@ -6,7 +6,7 @@ description: >-
 # 📖 Our Rules
 
 {% hint style="warning" %}
-## You are responsible for all activity and security on your account and any punishments issued for breaking the rules below. If you believe a punishment was applied incorrectly, you may submit an appeal through our [Discord](https://discord.gg/cyt) server or by contacting _support@mangostudios.uk_ if you are unable to use Discord.
+## You are responsible for all activity and security on your account and any punishments issued for breaking the rules below. If you believe a punishment was applied incorrectly, you may submit an appeal through our [Discord](https://discord.gg/cyt) server or by contacting _support@mangostudios.io_ if you are unable to use Discord.
 {% endhint %}
 
 ## General Rules
@@ -308,7 +308,7 @@ Evading a mute results in a ban for the initial duration of the mute.
 </details>
 
 {% hint style="info" %}
-Note: Chat Rules C1–C3 are not enforced in private messages unless they are reported. If another player is harassing you through DMs, first ask them to stop. If the behavior continues, report it to staff via [Discord](https://discord.gg/cyt) or by emailing _support@mangostudios.uk_ if you do not use Discord.
+Note: Chat Rules C1–C3 are not enforced in private messages unless they are reported. If another player is harassing you through DMs, first ask them to stop. If the behavior continues, report it to staff via [Discord](https://discord.gg/cyt) or by emailing _support@mangostudios.io_ if you do not use Discord.
 
 Mute evasion in any chat channel is strictly prohibited and will be punished regardless of whether it is reported.
 
