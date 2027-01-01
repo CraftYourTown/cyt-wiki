@@ -1,6 +1,6 @@
 ---
 description: >-
-  A beginner's guide to Slimefun on CraftYourTown Towny. Learn how to start, build multiblocks and use our add-ons.
+  A beginner's guide to Slimefun on the CraftYourTown Towny Minecraft server. Learn how to start, build multiblocks, and use machines, androids and add-ons.
 ---
 
 # Slimefun Guide
@@ -18,6 +18,10 @@ In-Game Command: **/sf guide**
 Slimefun adds hundreds of new items, machines and tools, from backpacks and jetpacks to automatic farms and electric networks. It's like playing with mods, but you don't need to install anything.
 
 We run our own version, so some things are different from other servers.
+
+{% hint style="success" %}
+New to CraftYourTown? Join our Slimefun Towny server for free at **mc.cyt.gg**, and [see what you can build](https://craftyourtown.com/slimefun)!
+{% endhint %}
 
 ### How do I get started?
 

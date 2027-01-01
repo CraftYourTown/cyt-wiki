@@ -53,6 +53,9 @@ description: >-
 **Q: I'm new, where do I start?**\
 **A:** See our [Getting Started](towny/getting-started.md) guide!
 
+**Q: Do you have Slimefun?**\
+**A:** Yes, on our Towny server! You don't need any mods, and everything is unlocked from the start. Type `/sf guide` in-game, or see our [Slimefun Guide](towny/features/slimefun.md).
+
 **Q: Is there an easier way to use Towny than typing commands?**\
 **A:** Yes! Type `/tm` to open the Towny Menu. See [Towny Menus](towny/menus.md) for what each button does.
 

@@ -1,6 +1,6 @@
 ---
 description: >-
-  The official CraftYourTown Minecraft server wiki, with guides to our Towny and Skyblock servers for Java and Bedrock. Join at mc.cyt.gg.
+  The official CraftYourTown Minecraft server wiki, with guides to Slimefun, Towny and Skyblock for Java and Bedrock. Join at mc.cyt.gg.
 cover: .gitbook/assets/image (16).png
 coverY: 0
 layout:
@@ -44,7 +44,7 @@ Anyone can suggest or make changes to this Wiki by creating a pull request/issue
 
 ## Where would you like to start?
 
-New here? Take a look at our Getting Started guides for [Towny](play/towny/getting-started.md) and [Skyblock](play/skyblock/getting-started.md)!
+New here? Take a look at our Getting Started guides for [Towny](play/towny/getting-started.md) and [Skyblock](play/skyblock/getting-started.md)! Here for the machines? Go straight to our [Slimefun Guide](play/towny/features/slimefun.md).
 
 {% content-ref url="play/towny/README.md" %}
 [README.md](play/towny/README.md)
