@@ -35,6 +35,17 @@ It costs **$100** to auction an item, and there's a **15% tax** when it sells (t
 
 Type **/bid \<amount>** while the auction is running. The first bid can match the starting price. Each auction lasts for about **2 minutes**.
 
+### **Can I bid automatically?**
+
+Yes! Type **/bidauto \<max>** with the most you're willing to pay. If someone else bids, you'll automatically bid just enough to stay ahead, without going over your maximum.
+
+* You only pay the winning bid, not your maximum, and other players can't see what it is
+* If two players have the same maximum, whoever set theirs first wins
+* Type **/bidauto** again with a new amount to change your maximum, or **/bidauto off** to stop. Your current bid still stands
+* It only lasts for the current auction, and keeps bidding if you log off
+
+It works for cash and CYT Coin auctions. Coin auto bids always need to be confirmed by running the command again.
+
 ### **Can I auction something for CYT Coins?**
 
 Yes! [CYT Coin](cyt-coins.md) auctions are being trialled, so only **Netherite** (Towny) and **Dragon** (Skyblock) players can start them for now. Anyone can bid.
