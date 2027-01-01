@@ -85,6 +85,6 @@ Some ranks unlock something extra too:
 
 ### Store Ranks
 
-Store ranks are bought with [CYT Coins](../../content/cyt-coins.md), which you can purchase on our [Store](https://store.craftyourtown.com).
+Store ranks are bought with [CYT Coins](../../content/cyt-coins.md), which you can purchase on our [Store](https://craftyourtown.com/store).
 
 Type `/store` and click "Store Ranks" for more info!

@@ -34,7 +34,7 @@ description: >-
 **A:** It depends on the crate. You can win keys from server activities, such as Tournaments and voting. If you’re looking for a Mango or Clover key, take a look at our Store! See [Crates](content/crates.md) for more info.
 
 **Q: How do I find the Store?**\
-**A:** Type `/store` in-game, or go to [https://store.craftyourtown.com/](https://store.craftyourtown.com/) to buy coins. See [CYT Coins & Store](content/cyt-coins.md) for more info!
+**A:** Type `/store` in-game, or go to [https://craftyourtown.com/store](https://craftyourtown.com/store) to buy coins. See [CYT Coins & Store](content/cyt-coins.md) for more info!
 
 **Q: How do I apply for Staff?**\
 **A:** You can apply on [our website](https://craftyourtown.com/apply)!

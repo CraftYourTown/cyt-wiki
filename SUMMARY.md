@@ -63,7 +63,7 @@
 
 ## Additional Links
 
-* [🛒 Store](https://store.craftyourtown.com)
+* [🛒 Store](https://craftyourtown.com/store)
 * [🎧 Discord](https://discord.com/invite/cyt)
 * [🔗 Website](https://craftyourtown.com)
 * [🗺️ Live Map](https://map.craftyourtown.com)

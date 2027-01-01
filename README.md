@@ -38,7 +38,7 @@ Anyone can suggest or make changes to this Wiki by creating a pull request/issue
 {% hint style="info" %}
 ✨ **Java IP:** mc.cyt.gg\
 ✨ **Bedrock IP:** br.cyt.gg (port 19132)\
-🌠 **Store:** [https://store.craftyourtown.com/](https://store.craftyourtown.com/)\
+🌠 **Store:** [https://craftyourtown.com/store](https://craftyourtown.com/store)\
 🌎 **Live Map:** [https://map.craftyourtown.com/](https://map.craftyourtown.com/)
 {% endhint %}
 

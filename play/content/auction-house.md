@@ -39,4 +39,4 @@ Yes! Type **/ah**, click the **"My Auctions"** beacon, then the **"Expired Aucti
 
 ### **How do I get more slots?**
 
-You can get more slots by ranking up through **/ranks**, or by buying a rank from our [store](https://store.craftyourtown.com/) (or type **/store**).
+You can get more slots by ranking up through **/ranks**, or by buying a rank from our [store](https://craftyourtown.com/store) (or type **/store**).

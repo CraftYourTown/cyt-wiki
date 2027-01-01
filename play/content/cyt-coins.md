@@ -29,7 +29,7 @@ CYT Coins are different from **cash** ($), which you earn by playing, and from *
 
 #### Buy them from our website
 
-1. Go to [store.craftyourtown.com](https://store.craftyourtown.com/)
+1. Go to [craftyourtown.com/store](https://craftyourtown.com/store)
 2. Sign in with your Minecraft username. If you play on **Bedrock**, put a full stop before it, such as `.Steve`
 3. Choose how many coins you'd like: **800**, **1,500**, **4,000**, **8,000** or **15,000**
 4. Open your cart and check out
