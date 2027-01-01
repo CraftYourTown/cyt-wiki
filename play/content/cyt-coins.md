@@ -15,7 +15,7 @@ In-Game Commands: **/coins** and **/store**
 
 ### What are CYT Coins?
 
-CYT Coins are our premium currency. You can spend them on ranks, crate keys and more in the in-game store, or use them to trade in the [Auction House](auction-house.md).
+CYT Coins are our premium currency. You can spend them on ranks, crate keys and more in the in-game store, or use them to trade in the [Auction House](auction-house.md) and bid in [Chat Auctions](auction-house-1.md).
 
 Your coins are shared between Towny and Skyblock, so you can spend the same balance on either server. You also keep them when a server resets for a new version.
 
@@ -42,7 +42,7 @@ Check that your username is spelt correctly before you pay!
 
 #### Earn them in-game
 
-* **Sell items for coins** - list something on the [Auction House](auction-house.md) with `/ah sell <price> coins`
+* **Sell items for coins** - list something on the [Auction House](auction-house.md) with `/ah sell <price> coins`. Netherite and Dragon players can also start a [Chat Auction](auction-house-1.md) with `/auc sell <starting bid> coins`
 * **Reach Rank X on Towny** - you'll get a bonus of 2,500 CYT Coins. See [Rankups](../towny/features/ranks.md)
 * **Compete on Skyblock** - the top 10 islands by [total worth](../skyblock/island-worth.md) win coins at the end of every month:
 
@@ -96,6 +96,8 @@ You can buy keys for our crates, such as Mango Keys and Clover Keys.
 #### Player Auctions
 
 Type `/ah` to browse items that other players are selling for coins. Unlike cash sales, there's **no tax** when an item sells for coins, but the usual **$100** listing fee still applies. Prices in coins are always whole numbers.
+
+You can also bid coins on items in [Chat Auctions](auction-house-1.md). Look out for the gold messages in chat!
 
 ### How do I send coins to someone?
 

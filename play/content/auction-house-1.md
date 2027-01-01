@@ -1,6 +1,6 @@
 ---
 description: >-
-  How to sell items fast with Chat Auctions on CraftYourTown. Start an auction, place bids and see what it costs.
+  How to sell items fast with Chat Auctions on CraftYourTown. Start an auction for cash or CYT Coins, place bids and see what it costs.
 ---
 
 # Chat Auctions
@@ -22,7 +22,7 @@ Not sure what to charge? Type **/iworth hand** while holding an item, or see [It
 Chat Auctions are the best way to sell an item quickly. Players bid on it in chat, and the highest bid wins. Type **/auc** to see the current auction.
 
 {% hint style="warning" %}
-It costs **$100** to auction an item, and there's a **15% tax** when it sells (the same as Chest Shops).
+It costs **$100** to auction an item, and there's a **15% tax** when it sells (the same as Chest Shops). Items sold for CYT Coins aren't taxed.
 {% endhint %}
 
 ### **How do I sell something?**
@@ -34,6 +34,29 @@ It costs **$100** to auction an item, and there's a **15% tax** when it sells (t
 ### **How do I bid?**
 
 Type **/bid \<amount>** while the auction is running. Each auction lasts for about **2 minutes**.
+
+### **Can I auction something for CYT Coins?**
+
+Yes! [CYT Coin](cyt-coins.md) auctions are being trialled, so only **Netherite** (Towny) and **Dragon** (Skyblock) players can start them for now. Anyone can bid.
+
+1. Hold the item you want to sell
+2. Type **/auc sell \<starting bid> coins**. The starting bid can be from **10** to **5,000** coins
+3. Type the command again to confirm the $100 fee, which is paid in cash
+
+There's **no tax**, so you get the full winning bid in coins.
+
+### **How do I bid with CYT Coins?**
+
+CYT Coin auctions are shown in **gold**, and their prices always say **CYT Coins**.
+
+1. Type **/bid \<amount>**. You always need to enter an amount, and it must be at least **2 coins** more than the current price
+2. Check the item and the price, then click **\[Click to confirm]** or type **/auc confirm** within 10 seconds
+
+You only need to confirm your first bid in each auction, and any bid that's at least double the current price. If you're outbid, your coins are refunded straight away.
+
+{% hint style="warning" %}
+CYT Coins are our premium currency, not cash! Check the amount before you confirm, as you can't take back a bid while you're the highest bidder.
+{% endhint %}
 
 ### **How do I collect my items?**
 
