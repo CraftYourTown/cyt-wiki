@@ -33,7 +33,7 @@ It costs **$100** to auction an item, and there's a **15% tax** when it sells (t
 
 ### **How do I bid?**
 
-Type **/bid \<amount>** while the auction is running. Each auction lasts for about **2 minutes**.
+Type **/bid \<amount>** while the auction is running. The first bid can match the starting price. Each auction lasts for about **2 minutes**.
 
 ### **Can I auction something for CYT Coins?**
 
@@ -49,8 +49,8 @@ There's **no tax**, so you get the full winning bid in coins.
 
 CYT Coin auctions are shown in **gold**, and their prices always say **CYT Coins**.
 
-1. Type **/bid \<amount>**. You always need to enter an amount, and it must be at least **2 coins** more than the current price
-2. Check the item and the price, then click **\[Click to confirm]** or type **/auc confirm** within 10 seconds
+1. Type **/bid \<amount>**. You always need to enter an amount, and it must be at least **2 coins** more than the highest bid. The first bid can match the starting price
+2. Check the item and the price, then run the same command again within 10 seconds to confirm
 
 You only need to confirm your first bid in each auction, and any bid that's at least double the current price. If you're outbid, your coins are refunded straight away.
 
